@@ -235,7 +235,7 @@ function renderJobs() {
   }
 
   container.innerHTML = filtered.map(j => `
-    <div class="job-card${j.reconocida ? ' reconocida' : ''}" onclick="if('${j.url}')window.open('${j.url}','_blank')">
+    <div class="job-card${j.reconocida ? ' reconocida' : ''}" onclick="var u='${j.url}';if(u && u!=='#')window.open(u,'_blank')">
       <div class="job-top">
         <div class="job-title">${esc(j.title)}</div>
         <div class="job-days ${daysClass(j.days)}">${daysLabel(j.days)}</div>
