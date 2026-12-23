@@ -17,6 +17,14 @@ from urllib.parse import quote_plus, urljoin
 import requests
 from bs4 import BeautifulSoup
 
+# Playwright para sitios que bloquean scrapers (Indeed, Bumeran)
+try:
+    from playwright.sync_api import sync_playwright
+    HAS_PLAYWRIGHT = True
+except ImportError:
+    HAS_PLAYWRIGHT = False
+    print("Playwright no disponible, Indeed y Bumeran usaran requests (pueden fallar)")
+
 # === CONFIGURACION ===
 
 LOCATION = "Lima, Peru"
@@ -305,17 +313,27 @@ def scrape_linkedin(keyword: str) -> list:
 
 
 def scrape_indeed(keyword: str) -> list:
-    """Busca en Indeed Peru."""
+    """Busca en Indeed Peru usando Playwright."""
     jobs = []
+    if not HAS_PLAYWRIGHT:
+        return jobs
+
     encoded_kw = quote_plus(keyword)
     url = f"https://pe.indeed.com/jobs?q={encoded_kw}&l=Lima&fromage=30"
 
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
-        if resp.status_code != 200:
-            return jobs
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page(
+                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            )
+            page.goto(url, timeout=20000)
+            page.wait_for_timeout(3000)
 
-        soup = BeautifulSoup(resp.text, "html.parser")
+            # Extraer con BeautifulSoup
+            soup = BeautifulSoup(page.content(), "html.parser")
+            browser.close()
+
         cards = soup.find_all("div", class_="job_seen_beacon") or soup.find_all("div", class_="cardOutline")
 
         for card in cards:
@@ -428,84 +446,78 @@ def scrape_computrabajo(keyword: str) -> list:
 
 
 def scrape_bumeran(keyword: str) -> list:
-    """Busca en Bumeran Peru."""
+    """Busca en Bumeran Peru usando Playwright."""
     jobs = []
+    if not HAS_PLAYWRIGHT:
+        return jobs
+
     encoded_kw = keyword.replace(" ", "-")
     url = f"https://www.bumeran.com.pe/empleos-busqueda-{encoded_kw}.html"
 
     try:
-        resp = requests.get(url, headers=HEADERS, timeout=15)
-        if resp.status_code != 200:
-            return jobs
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page(
+                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+            )
+            page.goto(url, timeout=20000)
+            page.wait_for_timeout(4000)  # Esperar a que cargue JS
 
-        soup = BeautifulSoup(resp.text, "html.parser")
+            soup = BeautifulSoup(page.content(), "html.parser")
+            browser.close()
 
-        # Bumeran usa mucho JS, intentar encontrar datos en script tags
-        scripts = soup.find_all("script")
-        for script in scripts:
-            text = script.string or ""
-            if '"avisos"' in text or '"listado"' in text:
-                # Intentar extraer JSON embebido
-                match = re.search(r'"avisos"\s*:\s*(\[.*?\])', text, re.DOTALL)
-                if match:
-                    try:
-                        avisos = json.loads(match.group(1))
-                        for aviso in avisos:
-                            title = aviso.get("titulo", "")
-                            company = aviso.get("empresa", "Empresa")
-                            location = aviso.get("ubicacion", "Lima")
-                            href = aviso.get("url", "")
-                            if href and not href.startswith("http"):
-                                href = f"https://www.bumeran.com.pe{href}"
+        # Buscar cards de empleo
+        cards = soup.find_all("div", class_=re.compile(r"aviso|card|posting|result"))
+        if not cards:
+            cards = soup.find_all("a", href=re.compile(r"/empleos/"))
 
-                            days = 7
-                            fecha = aviso.get("fechaPublicacion", "")
-                            if fecha:
-                                days = parse_relative_date(fecha)
+        for card in cards:
+            title_el = card.find("h2") or card.find("a", class_=re.compile(r"titulo|title"))
+            if not title_el and card.name == "a":
+                title_el = card
 
-                            jobs.append({
-                                "title": title,
-                                "company": company,
-                                "location": location,
-                                "platform": "Bumeran",
-                                "area": classify_area(title),
-                                "days": max(0, days),
-                                "salary": aviso.get("salario", ""),
-                                "url": href,
-                                "id": job_id(title, company),
-                                "reconocida": is_empresa_reconocida(company),
-                            })
-                    except json.JSONDecodeError:
-                        pass
+            company_el = card.find("h3") or card.find("span", class_=re.compile(r"empresa|company"))
 
-        # Fallback: parsear HTML
-        if not jobs:
-            cards = soup.find_all("div", class_="aviso")
-            for card in cards:
-                title_el = card.find("a", class_="titulo") or card.find("h2")
-                company_el = card.find("a", class_="empresa") or card.find("span", class_="empresa")
+            if not title_el:
+                continue
 
-                if not title_el:
-                    continue
+            title = title_el.get_text(strip=True)
+            if not title or len(title) < 5:
+                continue
 
-                title = title_el.get_text(strip=True)
-                company = company_el.get_text(strip=True) if company_el else "Empresa"
+            company = company_el.get_text(strip=True) if company_el else "Empresa"
+            href = ""
+            if title_el.name == "a":
                 href = title_el.get("href", "")
-                if href and not href.startswith("http"):
-                    href = f"https://www.bumeran.com.pe{href}"
+            else:
+                a_tag = card.find("a", href=True)
+                if a_tag:
+                    href = a_tag.get("href", "")
+            if href and not href.startswith("http"):
+                href = f"https://www.bumeran.com.pe{href}"
 
-                jobs.append({
-                    "title": title,
-                    "company": company,
-                    "location": "Lima",
-                    "platform": "Bumeran",
-                    "area": classify_area(title),
-                    "days": 7,
-                    "salary": "",
-                    "url": href,
-                    "id": job_id(title, company),
-                    "reconocida": is_empresa_reconocida(company),
-                })
+            # Buscar fecha
+            date_el = card.find("span", class_=re.compile(r"fecha|date|time|ago"))
+            days = 7
+            if date_el:
+                days = parse_relative_date(date_el.get_text(strip=True))
+
+            # Buscar salario
+            salary_el = card.find("span", class_=re.compile(r"salario|salary|sueldo"))
+            salary = salary_el.get_text(strip=True) if salary_el else ""
+
+            jobs.append({
+                "title": title,
+                "company": company,
+                "location": "Lima",
+                "platform": "Bumeran",
+                "area": classify_area(title),
+                "days": max(0, days),
+                "salary": salary,
+                "url": href,
+                "id": job_id(title, company),
+                "reconocida": is_empresa_reconocida(company),
+            })
 
     except Exception as e:
         print(f"  [Bumeran] Error buscando '{keyword}': {e}")
