@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-23 12:30",
+  "total": 25,
+  "platforms": ["LinkedIn", "CompuTrabajo", "Indeed", "Bumeran"],
+  "companies": 20,
+  "jobs": [
+    {"title": "Practicante Pre-Profesional Data Analytics", "company": "BCP - Banco de Crédito del Perú", "location": "Lima", "platform": "LinkedIn", "area": "Data Analytics", "days": 0, "salary": "S/ 1,200", "url": "#", "id": "a1", "reconocida": true},
+    {"title": "Practicante de Auditoría Interna", "company": "Deloitte", "location": "Lima", "platform": "LinkedIn", "area": "Auditoría", "days": 1, "salary": "", "url": "#", "id": "a2", "reconocida": true},
+    {"title": "Practicante de Data Science", "company": "Interbank", "location": "Lima", "platform": "CompuTrabajo", "area": "Data Science", "days": 2, "salary": "S/ 1,100", "url": "#", "id": "a3", "reconocida": true},
+    {"title": "Practicante Pre-Profesional BI", "company": "RIMAC Seguros", "location": "Lima", "platform": "LinkedIn", "area": "BI", "days": 1, "salary": "", "url": "#", "id": "a4", "reconocida": true},
+    {"title": "Practicante de Riesgos Crediticios", "company": "BBVA Perú", "location": "Lima", "platform": "Indeed", "area": "Riesgos", "days": 3, "salary": "S/ 1,000", "url": "#", "id": "a5", "reconocida": true},
+    {"title": "Practicante Actuarial", "company": "Pacífico Seguros", "location": "Lima", "platform": "LinkedIn", "area": "Actuarial", "days": 5, "salary": "", "url": "#", "id": "a6", "reconocida": true},
+    {"title": "Practicante de Compliance", "company": "Scotiabank Perú", "location": "Lima", "platform": "CompuTrabajo", "area": "Auditoría", "days": 2, "salary": "S/ 1,050", "url": "#", "id": "a7", "reconocida": true},
+    {"title": "Practicante de Machine Learning", "company": "Globant", "location": "Lima", "platform": "LinkedIn", "area": "Data Science", "days": 4, "salary": "", "url": "#", "id": "a8", "reconocida": true},
+    {"title": "Practicante Power BI - Área Comercial", "company": "Alicorp", "location": "Lima", "platform": "Bumeran", "area": "BI", "days": 6, "salary": "S/ 1,100", "url": "#", "id": "a9", "reconocida": true},
+    {"title": "Practicante de Control Interno", "company": "EY Perú", "location": "Lima", "platform": "LinkedIn", "area": "Auditoría", "days": 3, "salary": "", "url": "#", "id": "a10", "reconocida": true},
+    {"title": "Practicante Pre-Profesional Estadística", "company": "KPMG", "location": "Lima", "platform": "Indeed", "area": "Estadistica", "days": 7, "salary": "", "url": "#", "id": "a11", "reconocida": true},
+    {"title": "Practicante de Pricing y Analytics", "company": "Falabella Perú", "location": "Lima", "platform": "CompuTrabajo", "area": "Comercial", "days": 8, "salary": "S/ 1,000", "url": "#", "id": "a12", "reconocida": true},
+    {"title": "Practicante de Analista de Datos", "company": "Soluciones Data SAC", "location": "Lima", "platform": "CompuTrabajo", "area": "Data Analytics", "days": 1, "salary": "S/ 950", "url": "#", "id": "b1", "reconocida": false},
+    {"title": "Practicante de Base de Datos", "company": "Tech Solutions Perú", "location": "Lima", "platform": "Indeed", "area": "Data Analytics", "days": 3, "salary": "", "url": "#", "id": "b2", "reconocida": false},
+    {"title": "Practicante Pre-Profesional Data", "company": "Innova Group SRL", "location": "Lima", "platform": "CompuTrabajo", "area": "Data Analytics", "days": 2, "salary": "S/ 900", "url": "#", "id": "b3", "reconocida": false},
+    {"title": "Practicante de Auditoría", "company": "Contadores Asociados SAC", "location": "Lima", "platform": "Bumeran", "area": "Auditoría", "days": 5, "salary": "", "url": "#", "id": "b4", "reconocida": false},
+    {"title": "Practicante de Investigación de Mercados", "company": "Market Research Peru", "location": "Lima", "platform": "CompuTrabajo", "area": "Comercial", "days": 4, "salary": "S/ 850", "url": "#", "id": "b5", "reconocida": false},
+    {"title": "Practicante de Análisis Estadístico", "company": "DataPro Consulting", "location": "Lima", "platform": "Indeed", "area": "Estadistica", "days": 6, "salary": "", "url": "#", "id": "b6", "reconocida": false},
+    {"title": "Practicante de BI y Reportes", "company": "Gestión Digital EIRL", "location": "Lima", "platform": "Bumeran", "area": "BI", "days": 10, "salary": "S/ 800", "url": "#", "id": "b7", "reconocida": false},
+    {"title": "Practicante de Riesgos Operacionales", "company": "Consultoría Risk SAC", "location": "Lima", "platform": "CompuTrabajo", "area": "Riesgos", "days": 9, "salary": "", "url": "#", "id": "b8", "reconocida": false},
+    {"title": "Practicante de Data Analytics", "company": "PwC Perú", "location": "Lima", "platform": "LinkedIn", "area": "Data Analytics", "days": 0, "salary": "S/ 1,300", "url": "#", "id": "a13", "reconocida": true},
+    {"title": "Practicante de Ciencia de Datos", "company": "NTT Data", "location": "Lima", "platform": "LinkedIn", "area": "Data Science", "days": 12, "salary": "", "url": "#", "id": "a14", "reconocida": true},
+    {"title": "Practicante Pre-Profesional Actuarial", "company": "La Positiva Seguros", "location": "Lima", "platform": "CompuTrabajo", "area": "Actuarial", "days": 14, "salary": "S/ 1,000", "url": "#", "id": "a15", "reconocida": true},
+    {"title": "Practicante de SQL y Python", "company": "Digital Solutions Peru", "location": "Lima", "platform": "Indeed", "area": "Data Analytics", "days": 7, "salary": "S/ 900", "url": "#", "id": "b9", "reconocida": false},
+    {"title": "Practicante de Tableau / Power BI", "company": "Analytics Hub EIRL", "location": "Lima", "platform": "Bumeran", "area": "BI", "days": 15, "salary": "", "url": "#", "id": "b10", "reconocida": false}
+  ]
+}
