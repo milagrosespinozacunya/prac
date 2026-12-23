@@ -1,0 +1,39 @@
+name: Actualizar puestos de prácticas
+
+on:
+  schedule:
+    - cron: '0 12 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Ejecutar scraper
+        run: python scraper.py
+
+      - name: Commit y push si hay cambios
+        run: |
+          git config user.name "GitHub Actions Bot"
+          git config user.email "actions@github.com"
+          git add data/jobs.json
+          if git diff --staged --quiet; then
+            echo "No hay cambios nuevos"
+          else
+            git commit -m "Actualizar puestos $(date +'%Y-%m-%d %H:%M')"
+            git push
+          fi
