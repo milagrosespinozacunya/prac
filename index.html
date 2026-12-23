@@ -129,11 +129,24 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
   <input type="text" class="search-box" id="search" placeholder="Buscar puesto, empresa, palabra clave…">
 </div>
 
+<div class="section-label">Fecha de publicación</div>
+<div class="filter-row" id="date-filters">
+  <div class="chip active" data-val="">Todas</div>
+  <div class="chip" data-val="0">📅 Hoy</div>
+  <div class="chip" data-val="3">Últimos 3 días</div>
+  <div class="chip" data-val="7">Última semana</div>
+  <div class="chip" data-val="15">Últimas 2 sem</div>
+  <div class="chip" data-val="30">Último mes</div>
+</div>
+
 <div class="section-label">Empresa</div>
 <div class="filter-row" id="company-filters">
   <div class="chip active" data-val="">Todas</div>
   <div class="chip gold" data-val="reconocida">⭐ Reconocidas</div>
   <div class="chip" data-val="otra">Otras empresas</div>
+</div>
+<div style="padding:4px 16px 0">
+  <input type="text" class="search-box" id="company-search" placeholder="🔍 Buscar empresa específica…" style="font-size:.78rem;padding:7px 12px">
 </div>
 
 <div class="section-label">Plataforma</div>
@@ -160,7 +173,7 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 
 <script>
 let allJobs = [];
-let activeFilters = { platform: null, area: null, company: null };
+let activeFilters = { platform: null, area: null, company: null, dateRange: null };
 let currentSort = 'recent';
 let seenJobs = new Set();
 
@@ -225,6 +238,16 @@ function renderFilters(containerId, items, filterKey) {
   });
 }
 
+// Date filter
+document.getElementById('date-filters').addEventListener('click', e => {
+  const chip = e.target.closest('.chip');
+  if (!chip) return;
+  document.querySelectorAll('#date-filters .chip').forEach(c => c.classList.remove('active'));
+  chip.classList.add('active');
+  activeFilters.dateRange = chip.dataset.val ? parseInt(chip.dataset.val) : null;
+  renderJobs();
+});
+
 // Company filter (special because of gold styling)
 document.getElementById('company-filters').addEventListener('click', e => {
   const chip = e.target.closest('.chip');
@@ -235,15 +258,28 @@ document.getElementById('company-filters').addEventListener('click', e => {
   renderJobs();
 });
 
+// Company search
+document.getElementById('company-search').addEventListener('input', () => renderJobs());
+
 function renderJobs() {
   const q = document.getElementById('search').value.toLowerCase().trim();
   const container = document.getElementById('jobs-container');
+
+  const companyQ = document.getElementById('company-search').value.toLowerCase().trim();
 
   let filtered = allJobs.filter(j => {
     if (activeFilters.platform && j.platform !== activeFilters.platform) return false;
     if (activeFilters.area && j.area !== activeFilters.area) return false;
     if (activeFilters.company === 'reconocida' && !j.reconocida) return false;
     if (activeFilters.company === 'otra' && j.reconocida) return false;
+    // Date filter
+    if (activeFilters.dateRange !== null) {
+      if (activeFilters.dateRange === 0) { if (j.days !== 0) return false; }
+      else { if (j.days > activeFilters.dateRange) return false; }
+    }
+    // Company name filter
+    if (companyQ && !j.company.toLowerCase().includes(companyQ)) return false;
+    // General search
     if (q) {
       const text = `${j.title} ${j.company} ${j.area} ${j.platform} ${j.location} ${j.salary || ''}`.toLowerCase();
       return q.split(/\s+/).every(word => text.includes(word));
