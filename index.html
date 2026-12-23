@@ -67,6 +67,10 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 .job-days.old{background:#991b1b33;color:var(--red)}
 .job-company{color:var(--tx2);font-size:.76rem;margin-top:4px;display:flex;align-items:center;gap:5px}
 .badge-reconocida{background:#92400e;color:var(--gold);font-size:.58rem;padding:1px 6px;border-radius:6px;font-weight:600}
+.badge-nuevo{background:#065f46;color:#34d399;font-size:.58rem;padding:1px 6px;border-radius:6px;font-weight:600;animation:pulse 2s ease-in-out 3}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+.job-card.no-visto{border-left:3px solid var(--green)}
+.job-card.reconocida.no-visto{border-left:3px solid var(--green)}
 .job-meta{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap;align-items:center}
 .tag{font-size:.64rem;padding:2px 8px;border-radius:10px;font-weight:500}
 .tag-platform{border:1px solid #374151;color:var(--tx3)}
@@ -102,6 +106,7 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
   <p>Estadística · Lima, Perú · Actualización automática</p>
   <div class="stats-row">
     <div class="stat"><b id="s-total">—</b> puestos</div>
+    <div class="stat" style="background:#065f4699"><b id="s-nuevos">—</b> nuevos</div>
     <div class="stat"><b id="s-reconocidas">—</b> reconocidas</div>
     <div class="stat"><b id="s-platforms">—</b> plataformas</div>
     <div class="stat"><b id="s-companies">—</b> empresas</div>
@@ -110,9 +115,12 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 
 <div class="update-bar">
   <span id="updated-text">Cargando datos…</span>
-  <button class="refresh-btn" id="refresh-btn" onclick="refreshData()">
-    <span class="refresh-icon">↻</span> Actualizar
-  </button>
+  <div style="display:flex;gap:6px">
+    <button class="refresh-btn" style="background:#065f46" onclick="markAllSeen()">✓ Todo visto</button>
+    <button class="refresh-btn" id="refresh-btn" onclick="refreshData()">
+      <span class="refresh-icon">↻</span> Actualizar
+    </button>
+  </div>
 </div>
 
 <div class="controls">
@@ -152,6 +160,29 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 let allJobs = [];
 let activeFilters = { platform: null, area: null, company: null };
 let currentSort = 'recent';
+let seenJobs = new Set();
+
+// Load seen jobs from localStorage
+try {
+  const saved = localStorage.getItem('practicas_seen');
+  if (saved) seenJobs = new Set(JSON.parse(saved));
+} catch(e) {}
+
+function markAsSeen(jobId) {
+  seenJobs.add(jobId);
+  try { localStorage.setItem('practicas_seen', JSON.stringify([...seenJobs])); } catch(e) {}
+}
+
+function markAllSeen() {
+  allJobs.forEach(j => seenJobs.add(j.id || (j.title + '|' + j.company)));
+  try { localStorage.setItem('practicas_seen', JSON.stringify([...seenJobs])); } catch(e) {}
+  document.getElementById('s-nuevos').textContent = '0';
+  document.querySelectorAll('.job-card.no-visto').forEach(c => {
+    c.classList.remove('no-visto');
+    const badge = c.querySelector('.badge-nuevo');
+    if (badge) badge.remove();
+  });
+}
 
 const platClass = {
   'LinkedIn': 'plat-linkedin',
@@ -234,10 +265,14 @@ function renderJobs() {
     return;
   }
 
-  container.innerHTML = filtered.map(j => `
-    <div class="job-card${j.reconocida ? ' reconocida' : ''}" onclick="var u='${j.url}';if(u && u!=='#')window.open(u,'_blank')">
+  container.innerHTML = filtered.map(j => {
+    const jobId = j.id || (j.title + '|' + j.company);
+    const isNew = !seenJobs.has(jobId);
+    const safeId = jobId.replace(/\\/g,'\\\\').replace(/'/g,"\\'");
+    return `
+    <div class="job-card${j.reconocida ? ' reconocida' : ''}${isNew ? ' no-visto' : ''}" onclick="var u='${j.url}';if(u && u!=='#')window.open(u,'_blank');markAsSeen('${safeId}');this.classList.remove('no-visto');var nb=this.querySelector('.badge-nuevo');if(nb)nb.remove();">
       <div class="job-top">
-        <div class="job-title">${esc(j.title)}</div>
+        <div class="job-title">${isNew ? '<span class="badge-nuevo">🆕 Nuevo</span> ' : ''}${esc(j.title)}</div>
         <div class="job-days ${daysClass(j.days)}">${daysLabel(j.days)}</div>
       </div>
       <div class="job-company">
@@ -250,8 +285,8 @@ function renderJobs() {
         ${j.salary ? `<span class="job-salary">${esc(j.salary)}</span>` : ''}
         ${j.location && j.location !== 'Lima' ? `<span class="job-location">${esc(j.location)}</span>` : ''}
       </div>
-    </div>
-  `).join('');
+    </div>`;
+  }).join('');
 }
 
 function esc(s) {
@@ -283,7 +318,9 @@ async function loadData() {
 
     // Stats
     const reconocidas = allJobs.filter(j => j.reconocida).length;
+    const nuevos = allJobs.filter(j => !seenJobs.has(j.id || (j.title + '|' + j.company))).length;
     document.getElementById('s-total').textContent = data.total || allJobs.length;
+    document.getElementById('s-nuevos').textContent = nuevos;
     document.getElementById('s-reconocidas').textContent = reconocidas;
     document.getElementById('s-platforms').textContent = (data.platforms || []).length;
     document.getElementById('s-companies').textContent = data.companies || '—';
