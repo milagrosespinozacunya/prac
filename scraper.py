@@ -28,7 +28,7 @@ except ImportError:
 # === CONFIGURACION ===
 
 LOCATION = "Lima, Peru"
-MAX_DAYS_OLD = 45  # Descartar puestos mas antiguos que esto
+MAX_DAYS_OLD = 7  # Descartar puestos de mas de 1 semana
 
 # Palabras clave: enfocadas en practicas pre-profesionales para universitarios
 KEYWORDS = [
@@ -312,33 +312,37 @@ def scrape_linkedin(keyword: str) -> list:
     return jobs
 
 
-def scrape_indeed(keyword: str) -> list:
-    """Busca en Indeed Peru usando Playwright."""
+def scrape_indeed(keyword: str, browser_page=None) -> list:
+    """Busca en Indeed Peru usando Playwright (pagina reutilizada)."""
     jobs = []
-    if not HAS_PLAYWRIGHT:
-        return jobs
-
     encoded_kw = quote_plus(keyword)
     url = f"https://pe.indeed.com/jobs?q={encoded_kw}&l=Lima&fromage=30"
 
-    try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
-            page = browser.new_page(
-                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-            )
-            page.goto(url, timeout=20000)
-            page.wait_for_timeout(3000)
+    page = browser_page
+    if not page:
+        return jobs
 
-            # Extraer con BeautifulSoup
-            soup = BeautifulSoup(page.content(), "html.parser")
-            browser.close()
+    try:
+        page.goto(url, timeout=25000, wait_until="domcontentloaded")
+        page.wait_for_timeout(4000)
+
+        html = page.content()
+
+        # Detectar si Indeed bloqueo (CAPTCHA o pagina vacia)
+        if "captcha" in html.lower() or "just a moment" in html.lower():
+            print("CAPTCHA detectado, saltando...")
+            return jobs
+
+        soup = BeautifulSoup(html, "html.parser")
 
         cards = soup.find_all("div", class_="job_seen_beacon") or soup.find_all("div", class_="cardOutline")
+        if not cards:
+            # Intentar selectores alternativos
+            cards = soup.find_all("div", class_=re.compile(r"job.*card|result.*card|tapItem"))
 
         for card in cards:
-            title_el = card.find("h2", class_="jobTitle") or card.find("a", class_="jcs-JobTitle")
-            company_el = card.find("span", attrs={"data-testid": "company-name"}) or card.find("span", class_="companyName")
+            title_el = card.find("h2", class_="jobTitle") or card.find("a", class_="jcs-JobTitle") or card.find("h2")
+            company_el = card.find("span", attrs={"data-testid": "company-name"}) or card.find("span", class_="companyName") or card.find("span", class_=re.compile(r"company"))
             location_el = card.find("div", attrs={"data-testid": "text-location"}) or card.find("div", class_="companyLocation")
             date_el = card.find("span", class_="date") or card.find("span", attrs={"data-testid": "myJobsStateDate"})
             salary_el = card.find("div", class_="salary-snippet-container") or card.find("div", attrs={"data-testid": "attribute_snippet_testid"})
@@ -380,7 +384,7 @@ def scrape_indeed(keyword: str) -> list:
     except Exception as e:
         print(f"  [Indeed] Error buscando '{keyword}': {e}")
 
-    time.sleep(1.5)
+    time.sleep(2)
     return jobs
 
 
@@ -445,26 +449,21 @@ def scrape_computrabajo(keyword: str) -> list:
     return jobs
 
 
-def scrape_bumeran(keyword: str) -> list:
-    """Busca en Bumeran Peru usando Playwright."""
+def scrape_bumeran(keyword: str, browser_page=None) -> list:
+    """Busca en Bumeran Peru usando Playwright (pagina reutilizada)."""
     jobs = []
-    if not HAS_PLAYWRIGHT:
-        return jobs
-
     encoded_kw = keyword.replace(" ", "-")
     url = f"https://www.bumeran.com.pe/empleos-busqueda-{encoded_kw}.html"
 
-    try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
-            page = browser.new_page(
-                user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-            )
-            page.goto(url, timeout=20000)
-            page.wait_for_timeout(4000)  # Esperar a que cargue JS
+    page = browser_page
+    if not page:
+        return jobs
 
-            soup = BeautifulSoup(page.content(), "html.parser")
-            browser.close()
+    try:
+        page.goto(url, timeout=25000, wait_until="domcontentloaded")
+        page.wait_for_timeout(4000)
+
+        soup = BeautifulSoup(page.content(), "html.parser")
 
         # Buscar cards de empleo
         cards = soup.find_all("div", class_=re.compile(r"aviso|card|posting|result"))
@@ -522,33 +521,44 @@ def scrape_bumeran(keyword: str) -> list:
     except Exception as e:
         print(f"  [Bumeran] Error buscando '{keyword}': {e}")
 
-    time.sleep(1.5)
+    time.sleep(2)
     return jobs
 
 
-def scrape_jooble(keyword: str) -> list:
-    """Busca en Jooble Peru (agregador de empleos)."""
+def scrape_jooble(keyword: str, browser_page=None) -> list:
+    """Busca en Jooble Peru usando Playwright (necesita JS)."""
     jobs = []
-    # Jooble tiene una API publica para buscar
-    url = "https://pe.jooble.org/api/"
-    # Tambien podemos scrapear la pagina directamente
     encoded_kw = quote_plus(keyword)
     page_url = f"https://pe.jooble.org/SearchResult?ukw={encoded_kw}&rgns=Lima"
 
-    try:
-        resp = requests.get(page_url, headers=HEADERS, timeout=15)
-        if resp.status_code != 200:
+    page = browser_page
+    if not page:
+        # Fallback con requests
+        try:
+            resp = requests.get(page_url, headers=HEADERS, timeout=15)
+            if resp.status_code != 200:
+                return jobs
+            html = resp.text
+        except Exception as e:
+            print(f"  [Jooble] Error: {e}")
+            return jobs
+    else:
+        try:
+            page.goto(page_url, timeout=25000, wait_until="domcontentloaded")
+            page.wait_for_timeout(4000)
+            html = page.content()
+        except Exception as e:
+            print(f"  [Jooble] Error navegando: {e}")
             return jobs
 
-        soup = BeautifulSoup(resp.text, "html.parser")
+    try:
+        soup = BeautifulSoup(html, "html.parser")
 
         # Jooble embeds job data in script tags as JSON
         scripts = soup.find_all("script")
         for script in scripts:
             text = script.string or ""
-            # Buscar datos de empleos en JSON embebido
             if '"vacancies"' in text or '"items"' in text:
-                # Extraer array de empleos
                 match = re.search(r'"items"\s*:\s*(\[.*?\])\s*[,}]', text, re.DOTALL)
                 if not match:
                     match = re.search(r'"vacancies"\s*:\s*(\[.*?\])\s*[,}]', text, re.DOTALL)
@@ -562,70 +572,52 @@ def scrape_jooble(keyword: str) -> list:
                             href = item.get("link", "") or item.get("url", "")
                             salary = item.get("salary", "")
                             date_text = item.get("date", "") or item.get("updated", "")
-
                             if not title:
                                 continue
-
                             days = 7
                             if date_text:
                                 days = parse_relative_date(date_text)
-
                             jobs.append({
-                                "title": title,
-                                "company": company,
-                                "location": location,
-                                "platform": "Jooble",
-                                "area": classify_area(title),
-                                "days": max(0, days),
-                                "salary": salary if salary else "",
-                                "url": href,
-                                "id": job_id(title, company),
+                                "title": title, "company": company, "location": location,
+                                "platform": "Jooble", "area": classify_area(title),
+                                "days": max(0, days), "salary": salary if salary else "",
+                                "url": href, "id": job_id(title, company),
                                 "reconocida": is_empresa_reconocida(company),
                             })
                     except json.JSONDecodeError:
                         pass
 
-        # Fallback: parsear HTML directamente
+        # Fallback: parsear HTML
         if not jobs:
-            cards = soup.find_all("article") or soup.find_all("div", class_=re.compile(r"vacancy|job"))
+            cards = soup.find_all("article") or soup.find_all("div", class_=re.compile(r"vacancy|job|_card"))
             for card in cards:
                 title_el = card.find("a", class_=re.compile(r"link|title")) or card.find("h2") or card.find("a", href=True)
                 company_el = card.find("span", class_=re.compile(r"company|employer"))
                 date_el = card.find("span", class_=re.compile(r"date|time"))
-
                 if not title_el:
                     continue
-
                 title = title_el.get_text(strip=True)
                 if not title or len(title) < 5:
                     continue
-
                 company = company_el.get_text(strip=True) if company_el else "Empresa"
                 href = title_el.get("href", "")
                 if href and not href.startswith("http"):
                     href = urljoin("https://pe.jooble.org", href)
-
                 days = 7
                 if date_el:
                     days = parse_relative_date(date_el.get_text(strip=True))
-
                 jobs.append({
-                    "title": title,
-                    "company": company,
-                    "location": "Lima",
-                    "platform": "Jooble",
-                    "area": classify_area(title),
-                    "days": max(0, days),
-                    "salary": "",
-                    "url": href,
-                    "id": job_id(title, company),
+                    "title": title, "company": company, "location": "Lima",
+                    "platform": "Jooble", "area": classify_area(title),
+                    "days": max(0, days), "salary": "",
+                    "url": href, "id": job_id(title, company),
                     "reconocida": is_empresa_reconocida(company),
                 })
 
     except Exception as e:
-        print(f"  [Jooble] Error buscando '{keyword}': {e}")
+        print(f"  [Jooble] Error parseando '{keyword}': {e}")
 
-    time.sleep(1.5)
+    time.sleep(2)
     return jobs
 
 
@@ -633,7 +625,12 @@ def scrape_talento_peru(keyword: str) -> list:
     """Busca en Talento Peru (portal del Estado peruano)."""
     jobs = []
     encoded_kw = quote_plus(keyword)
-    url = f"https://app.servir.gob.pe/DifsionOfertasExternoBackend/api/ofertas?numPagina=1&numRegistros=20&descripcionPuesto={encoded_kw}"
+    # Intentar varias URLs posibles del API
+    urls = [
+        f"https://app.servir.gob.pe/DifusionOfertasExternoBackend/api/ofertas?numPagina=1&numRegistros=20&descripcionPuesto={encoded_kw}",
+        f"https://www.servir.gob.pe/api/ofertas?numPagina=1&numRegistros=20&descripcionPuesto={encoded_kw}",
+    ]
+    url = urls[0]  # Usar la primera por defecto
 
     try:
         resp = requests.get(url, headers={**HEADERS, "Accept": "application/json"}, timeout=15)
@@ -692,20 +689,19 @@ def main():
     print(f"=== Scraper de Practicas para Estadistica ===")
     print(f"Fecha: {datetime.now().strftime('%Y-%m-%d %H:%M')}")
     print(f"Keywords: {len(KEYWORDS)}")
+    print(f"Playwright disponible: {HAS_PLAYWRIGHT}")
     print()
 
     all_jobs = {}  # id -> job (para deduplicar)
 
-    scrapers = [
+    # --- Plataformas que NO necesitan Playwright ---
+    simple_scrapers = [
         ("LinkedIn", scrape_linkedin),
-        ("Indeed", scrape_indeed),
         ("CompuTrabajo", scrape_computrabajo),
-        ("Bumeran", scrape_bumeran),
-        ("Jooble", scrape_jooble),
         ("Talento Perú", scrape_talento_peru),
     ]
 
-    for platform_name, scraper_fn in scrapers:
+    for platform_name, scraper_fn in simple_scrapers:
         print(f"\n--- {platform_name} ---")
         platform_count = 0
         for kw in KEYWORDS:
@@ -714,7 +710,6 @@ def main():
             new = 0
             for job in results:
                 if job["id"] not in all_jobs and job["days"] <= MAX_DAYS_OLD:
-                    # Filtrar: solo puestos que realmente sean de practicante
                     if not is_practicante(job["title"]):
                         continue
                     all_jobs[job["id"]] = job
@@ -722,6 +717,60 @@ def main():
             platform_count += new
             print(f"{len(results)} encontrados, {new} nuevos")
         print(f"  Total {platform_name}: {platform_count} puestos unicos")
+
+    # --- Plataformas que NECESITAN Playwright (un solo navegador compartido) ---
+    if HAS_PLAYWRIGHT:
+        pw_scrapers = [
+            ("Indeed", scrape_indeed),
+            ("Bumeran", scrape_bumeran),
+            ("Jooble", scrape_jooble),
+        ]
+
+        print(f"\n>>> Iniciando navegador Playwright para Indeed, Bumeran y Jooble...")
+        try:
+            with sync_playwright() as p:
+                browser = p.chromium.launch(
+                    headless=True,
+                    args=[
+                        "--disable-blink-features=AutomationControlled",
+                        "--no-sandbox",
+                        "--disable-dev-shm-usage",
+                    ]
+                )
+                context = browser.new_context(
+                    user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+                    viewport={"width": 1366, "height": 768},
+                    locale="es-PE",
+                )
+                # Ocultar webdriver
+                context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+                pw_page = context.new_page()
+
+                for platform_name, scraper_fn in pw_scrapers:
+                    print(f"\n--- {platform_name} ---")
+                    platform_count = 0
+                    # Usar menos keywords para plataformas con Playwright (mas lento)
+                    pw_keywords = KEYWORDS[:10]  # Solo las 10 mas importantes
+                    for kw in pw_keywords:
+                        print(f"  Buscando: {kw}...", end=" ", flush=True)
+                        results = scraper_fn(kw, browser_page=pw_page)
+                        new = 0
+                        for job in results:
+                            if job["id"] not in all_jobs and job["days"] <= MAX_DAYS_OLD:
+                                if not is_practicante(job["title"]):
+                                    continue
+                                all_jobs[job["id"]] = job
+                                new += 1
+                        platform_count += new
+                        print(f"{len(results)} encontrados, {new} nuevos")
+                    print(f"  Total {platform_name}: {platform_count} puestos unicos")
+
+                browser.close()
+            print(">>> Navegador Playwright cerrado.")
+        except Exception as e:
+            print(f">>> Error con Playwright: {e}")
+    else:
+        print("\n>>> Playwright no disponible. Indeed, Bumeran y Jooble no se buscaran.")
 
     # Ordenar por dias (mas recientes primero)
     jobs_list = sorted(all_jobs.values(), key=lambda j: j["days"])

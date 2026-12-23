@@ -133,10 +133,9 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 <div class="filter-row" id="date-filters">
   <div class="chip active" data-val="">Todas</div>
   <div class="chip" data-val="0">📅 Hoy</div>
+  <div class="chip" data-val="1">Ayer</div>
   <div class="chip" data-val="3">Últimos 3 días</div>
   <div class="chip" data-val="7">Última semana</div>
-  <div class="chip" data-val="15">Últimas 2 sem</div>
-  <div class="chip" data-val="30">Último mes</div>
 </div>
 
 <div class="section-label">Empresa</div>
@@ -145,12 +144,15 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
   <div class="chip gold" data-val="reconocida">⭐ Reconocidas</div>
   <div class="chip" data-val="otra">Otras empresas</div>
 </div>
-<div style="padding:4px 16px 0">
-  <input type="text" class="search-box" id="company-search" placeholder="🔍 Buscar empresa específica…" style="font-size:.78rem;padding:7px 12px">
-</div>
 
 <div class="section-label">Plataforma</div>
 <div class="filter-row" id="platform-filters"></div>
+
+<div class="section-label">Palabra clave</div>
+<div class="filter-row" id="keyword-filters">
+  <div class="chip active" data-val="">Todos</div>
+  <div class="chip" data-val="estadistica" style="border-color:#a78bfa">📊 Dice "Estadística"</div>
+</div>
 
 <div class="section-label">Área</div>
 <div class="filter-row" id="area-filters"></div>
@@ -173,7 +175,7 @@ body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--
 
 <script>
 let allJobs = [];
-let activeFilters = { platform: null, area: null, company: null, dateRange: null };
+let activeFilters = { platform: null, area: null, company: null, dateRange: null, keyword: null };
 let currentSort = 'recent';
 let seenJobs = new Set();
 
@@ -258,14 +260,19 @@ document.getElementById('company-filters').addEventListener('click', e => {
   renderJobs();
 });
 
-// Company search
-document.getElementById('company-search').addEventListener('input', () => renderJobs());
+// Keyword filter (estadistica)
+document.getElementById('keyword-filters').addEventListener('click', e => {
+  const chip = e.target.closest('.chip');
+  if (!chip) return;
+  document.querySelectorAll('#keyword-filters .chip').forEach(c => c.classList.remove('active'));
+  chip.classList.add('active');
+  activeFilters.keyword = chip.dataset.val || null;
+  renderJobs();
+});
 
 function renderJobs() {
   const q = document.getElementById('search').value.toLowerCase().trim();
   const container = document.getElementById('jobs-container');
-
-  const companyQ = document.getElementById('company-search').value.toLowerCase().trim();
 
   let filtered = allJobs.filter(j => {
     if (activeFilters.platform && j.platform !== activeFilters.platform) return false;
@@ -277,8 +284,11 @@ function renderJobs() {
       if (activeFilters.dateRange === 0) { if (j.days !== 0) return false; }
       else { if (j.days > activeFilters.dateRange) return false; }
     }
-    // Company name filter
-    if (companyQ && !j.company.toLowerCase().includes(companyQ)) return false;
+    // Keyword filter: dice "estadistica" en titulo o empresa
+    if (activeFilters.keyword === 'estadistica') {
+      const text = `${j.title} ${j.company}`.toLowerCase();
+      if (!text.includes('estadis') && !text.includes('estadís')) return false;
+    }
     // General search
     if (q) {
       const text = `${j.title} ${j.company} ${j.area} ${j.platform} ${j.location} ${j.salary || ''}`.toLowerCase();
