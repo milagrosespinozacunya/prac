@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23 19:16",
-  "total": 286,
+  "updated": "2026-12-23 19:39",
+  "total": 191,
   "platforms": [
     "CompuTrabajo",
     "LinkedIn"
   ],
-  "companies": 256,
+  "companies": 170,
   "jobs": [
     {
       "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
@@ -17,6 +17,18 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/fraud-operations-intern-practicante-de-prevenci%C3%B3n-de-fraude-at-sezzle-4505952356",
       "id": "47f6637400ae",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Contabilidad",
+      "company": "ALS",
+      "location": "Lima, Perú",
+      "platform": "LinkedIn",
+      "area": "Data Analytics",
+      "days": 0,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-de-contabilidad-at-als-4494849065",
+      "id": "4fcd2b21ecb5",
       "reconocida": false
     },
     {
@@ -32,6 +44,18 @@
       "reconocida": true
     },
     {
+      "title": "Practicante PreProfesional de Motores",
+      "company": "Banco Falabella Perú",
+      "location": "Lima, Perú",
+      "platform": "LinkedIn",
+      "area": "Data Analytics",
+      "days": 0,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-motores-at-banco-falabella-per%C3%BA-4505964556",
+      "id": "39f6325f8dba",
+      "reconocida": true
+    },
+    {
       "title": "Practicante Profesional de Prevención y Riesgos",
       "company": "Grupo Falabella",
       "location": "Lima, Perú",
@@ -44,30 +68,6 @@
       "reconocida": true
     },
     {
-      "title": "Auditor Sr de procesos y analytics",
-      "company": "Alicorp",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/auditor-sr-de-procesos-y-analytics-at-alicorp-4505601734",
-      "id": "92d994b734c3",
-      "reconocida": true
-    },
-    {
-      "title": "Visibility Analyst",
-      "company": "Unilever",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/visibility-analyst-at-unilever-4504678309",
-      "id": "40ada2f3fadd",
-      "reconocida": true
-    },
-    {
       "title": "Practicante Profesional de Buyers & Allocators (Planeamiento Comercial y Gestión de Inventario)",
       "company": "Skechers",
       "location": "Área metropolitana de Lima",
@@ -77,6 +77,18 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-de-buyers-allocators-planeamiento-comercial-y-gesti%C3%B3n-de-inventario-at-skechers-4489654284",
       "id": "c4c19f215e51",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Pre o Profesional Comercial",
+      "company": "Practicante Pre o Profesional Comercial",
+      "location": "Hace  1  hora",
+      "platform": "CompuTrabajo",
+      "area": "Data Science",
+      "days": 0,
+      "salary": "",
+      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-o-profesional-comercial-miraflores-en-miraflores-A5C549781D7EE6FF61373E686DCF3405#lc=ListOffers-Score3-0",
+      "id": "1b7fdb6ca8f1",
       "reconocida": false
     },
     {
@@ -104,129 +116,9 @@
       "reconocida": false
     },
     {
-      "title": "Analista de Compensaciones y Administración de Personal",
-      "company": "Analista de Compensaciones y Administración de Personal",
-      "location": "Hace  9  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-compensaciones-y-administracion-de-personal-sector-agroindustrial-en-pichanaqui-4088EAF16D6B3BB261373E686DCF3405#lc=ListOffers-Score3-1",
-      "id": "9bb7ccda2b91",
-      "reconocida": false
-    },
-    {
-      "title": "Asesor de Ventas Junior de Montacargas",
-      "company": "Asesor de Ventas Junior de Montacargas",
-      "location": "Hace  2  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-ventas-junior-de-montacargas-en-yanahuara-BB6F6C0365FCA1A261373E686DCF3405#lc=ListOffers-Score0-8",
-      "id": "49a8485f315a",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Jr de Inventario Villa el Salvador",
-      "company": "Analista Jr de Inventario Villa el Salvador",
-      "location": "Hace  4  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-jr-de-inventario-villa-el-salvador-villa-el-salvador-en-villa-el-salvador-D3D6145FA6FD9A5661373E686DCF3405#lc=ListOffers-Score0-9",
-      "id": "4dd550f56559",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Junior de Contabilidad / Control de existencias",
-      "company": "Analista Junior de Contabilidad / Control de existencias",
-      "location": "Hace  5  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-de-contabilidad-control-de-existencias-en-lima-47A55BA43FF8334161373E686DCF3405#lc=ListOffers-Score0-10",
-      "id": "e9f9db03f63b",
-      "reconocida": false
-    },
-    {
-      "title": "Analista SRE Junior / San Isidro",
-      "company": "Analista SRE Junior / San Isidro",
-      "location": "Hace  8  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-sre-junior-san-isidro-en-san-isidro-A5DDFF2DFEE14ABC61373E686DCF3405#lc=ListOffers-Score0-11",
-      "id": "2b83b6b4c731",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Junior de Marketing Digital (SEO, CRM y Automatización)",
-      "company": "Analista Junior de Marketing Digital (SEO, CRM y Automatización)",
-      "location": "Hace  8  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-de-marketing-digital-seo-crm-y-automatizacion-en-santiago-de-surco-1053A902403AFFEB61373E686DCF3405#lc=ListOffers-Score0-12",
-      "id": "1d65a76bf2ff",
-      "reconocida": false
-    },
-    {
-      "title": "Analista QA Junior / Calidad / Hibrido",
-      "company": "Analista QA Junior / Calidad / Hibrido",
-      "location": "Hace  9  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-qa-junior-calidad-hibrido-en-magdalena-del-mar-6A79B3F4A935566161373E686DCF3405#lc=ListOffers-Score0-13",
-      "id": "5efb042586eb",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Junior de Centro de Idiomas",
-      "company": "Analista Junior de Centro de Idiomas",
-      "location": "Hace  9  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-de-centro-de-idiomas-en-san-isidro-AF4F0550375B03A261373E686DCF3405#lc=ListOffers-Score0-14",
-      "id": "88d0df746eba",
-      "reconocida": false
-    },
-    {
-      "title": "Asesor de Negocios Junior / Intermedio",
-      "company": "Asesor de Negocios Junior / Intermedio",
-      "location": "Hace  9  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asesor-de-negocios-junior-intermedio-agencia-ate-en-ate-88B2CE6E5BC0639261373E686DCF3405#lc=ListOffers-Score0-15",
-      "id": "aaf60ffcae03",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Jr de Laboratorio (egresados sin experiencia)",
-      "company": "Analista Jr de Laboratorio (egresados sin experiencia)",
-      "location": "Hace  23  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-jr-de-laboratorio-egresados-sin-experiencia-en-callao-3E185DFDE3051A6561373E686DCF3405#lc=ListOffers-Score0-16",
-      "id": "79623ae7ec08",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Auditoría Interna",
       "company": "Practicante de Auditoría Interna",
-      "location": "Hace  4  horas",
+      "location": "Hace  5  horas",
       "platform": "CompuTrabajo",
       "area": "Auditoría",
       "days": 0,
@@ -238,7 +130,7 @@
     {
       "title": "Practicante Preprofesional (Administración / Logística)",
       "company": "Practicante Preprofesional (Administración / Logística)",
-      "location": "Hace  2  horas",
+      "location": "Hace  3  horas",
       "platform": "CompuTrabajo",
       "area": "Data Analytics",
       "days": 0,
@@ -250,7 +142,7 @@
     {
       "title": "Practicante de contabilidad",
       "company": "Practicante de contabilidad",
-      "location": "Hace  4  horas",
+      "location": "Hace  5  horas",
       "platform": "CompuTrabajo",
       "area": "Data Analytics",
       "days": 0,
@@ -272,45 +164,9 @@
       "reconocida": false
     },
     {
-      "title": "Asistente Junior SIG / SST",
-      "company": "Asistente Junior SIG / SST",
-      "location": "Más de 30 días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-sst-en-ate-D0396AEB13BD472A61373E686DCF3405#lc=ListOffers-Score3-15",
-      "id": "465b6cef6a3c",
-      "reconocida": false
-    },
-    {
-      "title": "Auditor Junior para pollería Kikos",
-      "company": "Auditor Junior para pollería Kikos",
-      "location": "Hace  1  hora",
-      "platform": "CompuTrabajo",
-      "area": "Auditoría",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auditor-junior-para-polleria-kikos-control-operativo-en-restaurantes-en-san-juan-de-miraflores-6FC2069537B5CED961373E686DCF3405#lc=ListOffers-Score0-18",
-      "id": "85cc7b07c574",
-      "reconocida": false
-    },
-    {
-      "title": "Auxiliar de Calidad",
-      "company": "Auxiliar de Calidad",
-      "location": "Hace  2  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-calidad-creperia-artesanal-en-la-molina-9BBC2E9E5F8CA0B261373E686DCF3405#lc=ListOffers-Score0-19",
-      "id": "af1d970d5e4f",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Business Intelligence (BI) / Practicante de Inteligencia de Negocios",
       "company": "Practicante de Business Intelligence (BI) / Practicante de Inteligencia de Negocios",
-      "location": "Hace  4  horas",
+      "location": "Hace  5  horas",
       "platform": "CompuTrabajo",
       "area": "Data Science",
       "days": 0,
@@ -334,7 +190,7 @@
     {
       "title": "Practicante Profesional de Capital Humano (Gestión de personal) – Planta Lurín",
       "company": "Practicante Profesional de Capital Humano (Gestión de personal) – Planta Lurín",
-      "location": "Hace  2  horas",
+      "location": "Hace  3  horas",
       "platform": "CompuTrabajo",
       "area": "Data Analytics",
       "days": 0,
@@ -353,18 +209,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-ofertas-y-licitaciones-ingenieros-egresados-o-bachilleres-en-san-isidro-90B55EFDF6A55D8361373E686DCF3405#lc=ListOffers-Score3-5",
       "id": "4d03edaff0d8",
-      "reconocida": false
-    },
-    {
-      "title": "Asistente de Operaciones / Lima sur",
-      "company": "Asistente de Operaciones / Lima sur",
-      "location": "Hace  5  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-operaciones-lima-sur-chorrillos-en-lima-036A2BF555052E0561373E686DCF3405#lc=ListOffers-Score3-7",
-      "id": "13ce60a959fc",
       "reconocida": false
     },
     {
@@ -418,25 +262,13 @@
     {
       "title": "Practicante de Distribución",
       "company": "Practicante de Distribución",
-      "location": "Hace  9  horas",
+      "location": "Hace  10  horas",
       "platform": "CompuTrabajo",
       "area": "Data Analytics",
       "days": 0,
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-distribucion-pucallpa-en-pucallpa-AF0341087488346F61373E686DCF3405#lc=ListOffers-Score3-13",
       "id": "7d1f8722bf3a",
-      "reconocida": false
-    },
-    {
-      "title": "Analista de Trade Marketing / Consumo Masivo / Dermocosmética",
-      "company": "Analista de Trade Marketing / Consumo Masivo / Dermocosmética",
-      "location": "Hace  19  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-trade-marketing-consumo-masivo-dermocosmetica-consumo-masivo-en-miraflores-1A74C22CDA2C356661373E686DCF3405#lc=ListOffers-Score3-14",
-      "id": "fbebea71bd05",
       "reconocida": false
     },
     {
@@ -454,61 +286,13 @@
     {
       "title": "Practicante de control de calidad / Rioja",
       "company": "Practicante de control de calidad / Rioja",
-      "location": "Hace  22  horas",
+      "location": "Hace  23  horas",
       "platform": "CompuTrabajo",
       "area": "Data Analytics",
       "days": 0,
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-control-de-calidad-rioja-en-rioja-8DE709B65F904ABF61373E686DCF3405#lc=ListOffers-Score3-16",
       "id": "b0278d9c2c68",
-      "reconocida": false
-    },
-    {
-      "title": "Prevencionista de riesgos",
-      "company": "Prevencionista de riesgos",
-      "location": "30 de noviembre",
-      "platform": "CompuTrabajo",
-      "area": "Riesgos",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-prevencionista-de-riesgos-practicante-en-chorrillos-F39C53090D53C02361373E686DCF3405#lc=ListOffers-Score4-3",
-      "id": "3bfb8b74cb9e",
-      "reconocida": false
-    },
-    {
-      "title": "Programador de mantenimiento",
-      "company": "Programador de mantenimiento",
-      "location": "Hace  9  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-de-mantenimiento-en-lima-7561BFF5FA77862761373E686DCF3405#lc=ListOffers-Score3-4",
-      "id": "6ffdb5876194",
-      "reconocida": false
-    },
-    {
-      "title": "Visitador Médico Jr. Farmacias / Lima Norte",
-      "company": "Visitador Médico Jr. Farmacias / Lima Norte",
-      "location": "Hace  4  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-visitador-medico-jr-farmacias-lima-norte-planilla-completa-movilidad-comisiones-en-san-martin-de-porres-3CA708CD07E60AC461373E686DCF3405#lc=ListOffers-Score0-0",
-      "id": "566a7595fea9",
-      "reconocida": false
-    },
-    {
-      "title": "Abogado Junior",
-      "company": "Abogado Junior",
-      "location": "Más de 30 días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-abogado-junior-en-san-isidro-032203BD40E7117E61373E686DCF3405#lc=ListOffers-Score0-1",
-      "id": "53be0058febb",
       "reconocida": false
     },
     {
@@ -526,7 +310,7 @@
     {
       "title": "Practicante de derecho",
       "company": "Practicante de derecho",
-      "location": "Hace  6  horas",
+      "location": "Hace  7  horas",
       "platform": "CompuTrabajo",
       "area": "Data Analytics",
       "days": 0,
@@ -545,42 +329,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-economia-trujillo-en-trujillo-5DA3516C6000610F61373E686DCF3405#lc=ListOffers-Score3-18",
       "id": "620596163156",
-      "reconocida": false
-    },
-    {
-      "title": "Inspectores de Calidad / Empresa de alimentos y bebidas / Lurin",
-      "company": "Inspectores de Calidad / Empresa de alimentos y bebidas / Lurin",
-      "location": "Hace  2  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-inspectores-de-calidad-empresa-de-alimentos-y-bebidas-lurin-en-lurin-D3DF21BAFD4C237161373E686DCF3405#lc=ListOffers-Score0-7",
-      "id": "5b0c5d7a061b",
-      "reconocida": true
-    },
-    {
-      "title": "Asistente de Control de Calidad // Planta Industrial",
-      "company": "Asistente de Control de Calidad // Planta Industrial",
-      "location": "Hace  4  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-control-de-calidad-planta-industrial-turnos-rotativos-con-o-sin-experincia-en-arequipa-7973F48456927A9F61373E686DCF3405#lc=ListOffers-Score0-8",
-      "id": "8ff6fb6d4015",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Junior de Producto",
-      "company": "Analista Junior de Producto",
-      "location": "Hace  7  horas",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-de-producto-en-surquillo-8FC9C1EFBE29B21461373E686DCF3405#lc=ListOffers-Score0-9",
-      "id": "b52d27f2344f",
       "reconocida": false
     },
     {
@@ -620,21 +368,9 @@
       "reconocida": false
     },
     {
-      "title": "Auxiliar de Facturación",
-      "company": "Auxiliar de Facturación",
-      "location": "Más de 30 días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-de-facturacion-en-ventanilla-842F3CE24B971D0361373E686DCF3405#lc=ListOffers-Score3-15",
-      "id": "f8d7b79c991b",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Estrategia Corporativa",
       "company": "Practicante Estrategia Corporativa",
-      "location": "Hace  7  horas",
+      "location": "Hace  8  horas",
       "platform": "CompuTrabajo",
       "area": "Data Science",
       "days": 0,
@@ -668,39 +404,15 @@
       "reconocida": true
     },
     {
-      "title": "Practicante de Auditoría Financiera",
-      "company": "EY",
+      "title": "Practicante PREprofesional de contabilidad",
+      "company": "Hilti Latin America",
       "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-de-auditor%C3%ADa-financiera-at-ey-4453941179",
-      "id": "f560390b4ecf",
-      "reconocida": true
-    },
-    {
-      "title": "Jefe de Control Interno y Riesgos",
-      "company": "Falabella Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/jefe-de-control-interno-y-riesgos-at-saga-falabella-4505440839",
-      "id": "152557c9b0b1",
-      "reconocida": true
-    },
-    {
-      "title": "ML Engineer - Remote Work",
-      "company": "BairesDev",
-      "location": "Lima, Perú",
       "platform": "LinkedIn",
       "area": "Data Analytics",
       "days": 1,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/ml-engineer-remote-work-at-bairesdev-4504458520",
-      "id": "02e260179420",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-contabilidad-at-hilti-latin-america-4503543660",
+      "id": "33aec5433d83",
       "reconocida": false
     },
     {
@@ -836,42 +548,6 @@
       "reconocida": false
     },
     {
-      "title": "Analista  Junior en Control Microbiológico / Planta Ate",
-      "company": "Analista  Junior en Control Microbiológico / Planta Ate",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-en-control-microbiologico-planta-ate-en-ate-3E1B3EB7117742EC61373E686DCF3405#lc=ListOffers-Score0-17",
-      "id": "ecc07ee7d68d",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Comercial Junior",
-      "company": "Analista Comercial Junior",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-comercial-junior-telecomunicaciones-san-juan-de-miraflores-en-san-juan-de-miraflores-794526F1D790394061373E686DCF3405#lc=ListOffers-Score0-18",
-      "id": "9ee6e2f85f55",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Front Office Jr. / Sanna Clínica el Golf",
-      "company": "Analista Front Office Jr. / Sanna Clínica el Golf",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-front-office-jr-sanna-clinica-el-golf-en-san-isidro-A188B65424A8F15F61373E686DCF3405#lc=ListOffers-Score0-19",
-      "id": "0a2775e3d39d",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Compras/ Empresa Vainsa e Italgrif / Planta Lurín KM 40",
       "company": "Practicante de Compras/ Empresa Vainsa e Italgrif / Planta Lurín KM 40",
       "location": "Ayer",
@@ -908,42 +584,6 @@
       "reconocida": false
     },
     {
-      "title": "Ingenierio Fisico Metrologo",
-      "company": "Ingenierio Fisico Metrologo",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingenierio-fisico-metrologo-practicante-electronica-en-lima-7424759EC46B81CA61373E686DCF3405#lc=ListOffers-Score3-8",
-      "id": "02901a57a2c4",
-      "reconocida": true
-    },
-    {
-      "title": "Asistente de Procesos",
-      "company": "Asistente de Procesos",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-procesos-en-san-juan-de-miraflores-3A891577BA78DC8361373E686DCF3405#lc=ListOffers-Score3-9",
-      "id": "a5af7f7f1993",
-      "reconocida": false
-    },
-    {
-      "title": "Supervisor de Seguridad y Salud en el Trabajo",
-      "company": "Supervisor de Seguridad y Salud en el Trabajo",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-de-seguridad-y-salud-en-el-trabajo-sede-sur-empresa-industrial-de-alimentos-en-san-juan-de-miraflores-FFA8A92789E0D04C61373E686DCF3405#lc=ListOffers-Score3-10",
-      "id": "4342ce72afbd",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Profesional de Cadena de Suministro",
       "company": "Practicante Profesional de Cadena de Suministro",
       "location": "Ayer",
@@ -968,18 +608,6 @@
       "reconocida": true
     },
     {
-      "title": "Ingeniero de Datos Jr.",
-      "company": "Ingeniero de Datos Jr.",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-datos-jr-en-san-isidro-2E4146599549120B61373E686DCF3405#lc=ListOffers-Score0-7",
-      "id": "035795d63d6a",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Profesional de Seguridad y Salud en el Trabajo (SST)",
       "company": "Practicante Profesional de Seguridad y Salud en el Trabajo (SST)",
       "location": "Ayer",
@@ -1001,18 +629,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-auxiliar-o-practicante-ssoma-en-santa-anita-BC42F55BD6D416ED61373E686DCF3405#lc=ListOffers-Score3-7",
       "id": "ca97b81dea89",
-      "reconocida": false
-    },
-    {
-      "title": "Asistente SGI",
-      "company": "Asistente SGI",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-sgi-lima-en-chorrillos-FE0F4260DA1E4F1C61373E686DCF3405#lc=ListOffers-Score3-8",
-      "id": "e6695ea65c6f",
       "reconocida": false
     },
     {
@@ -1076,42 +692,6 @@
       "reconocida": false
     },
     {
-      "title": "Asistente de Calidad",
-      "company": "Asistente de Calidad",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-calidad-en-san-isidro-EC368392EDD6950161373E686DCF3405#lc=ListOffers-Score0-12",
-      "id": "39490c5e7779",
-      "reconocida": false
-    },
-    {
-      "title": "Auxiliar control de Calidad Industrial (Plásticos)",
-      "company": "Auxiliar control de Calidad Industrial (Plásticos)",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-control-de-calidad-industrial-plasticos-san-juan-de-lurigancho-rotativos-en-san-juan-de-lurigancho-820A3767055B4A3A61373E686DCF3405#lc=ListOffers-Score0-14",
-      "id": "f821e8ba871d",
-      "reconocida": false
-    },
-    {
-      "title": "Asistente de Proyectos y Gerencia",
-      "company": "Asistente de Proyectos y Gerencia",
-      "location": "Ayer",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 1,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-proyectos-y-gerencia-en-san-isidro-C4FB743D1A51592961373E686DCF3405#lc=ListOffers-Score3-4",
-      "id": "65b08ca6cb0d",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Profesional de Contabilidad/Egresado o Bachiller en la Carrera de Contabilidad",
       "company": "Practicante Profesional de Contabilidad/Egresado o Bachiller en la Carrera de Contabilidad",
       "location": "Ayer",
@@ -1121,18 +701,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-contabilidadegresado-o-bachiller-en-la-carrera-de-contabilidad-en-trujillo-6B21237F9480B67461373E686DCF3405#lc=ListOffers-Score3-7",
       "id": "c26e9f081052",
-      "reconocida": false
-    },
-    {
-      "title": "Especialista de Pricing",
-      "company": "Financiera Confianza S.A.A",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/especialista-de-pricing-at-financiera-confianza-s-a-a-4503135627",
-      "id": "b6931e143d7e",
       "reconocida": false
     },
     {
@@ -1172,18 +740,6 @@
       "reconocida": false
     },
     {
-      "title": "Analista de Investigación y Desarrollo Tecnológico",
-      "company": "Analista de Investigación y Desarrollo Tecnológico",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-investigacion-y-desarrollo-tecnologico-planilla-completa-en-chorrillos-DFCDB16D9A8051B861373E686DCF3405#lc=ListOffers-Score3-2",
-      "id": "bfdca9382a0a",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Profesional de Contabilidad /  Egresado o Bachiller – Callao",
       "company": "Practicante Profesional de Contabilidad /  Egresado o Bachiller – Callao",
       "location": "Hace  2  días",
@@ -1208,18 +764,6 @@
       "reconocida": false
     },
     {
-      "title": "Analista Senior de Impuestos",
-      "company": "Analista Senior de Impuestos",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-senior-de-impuestos-en-lima-2D3EC58D5C5ACD6E61373E686DCF3405#lc=ListOffers-Score3-13",
-      "id": "7ef1b382d479",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de almacén",
       "company": "Practicante de almacén",
       "location": "Hace  2  días",
@@ -1241,18 +785,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-business-intelligence-sanna-clinica-del-sur-arequipa-en-arequipa-6208B832E0522E2E61373E686DCF3405#lc=ListOffers-Score4-1",
       "id": "0f7434de28cc",
-      "reconocida": true
-    },
-    {
-      "title": "Analista de Datos Junior  Business Intelligence",
-      "company": "Analista de Datos Junior  Business Intelligence",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "BI",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-junior-business-intelligence-en-santa-anita-97B2364C1646EEEE61373E686DCF3405#lc=ListOffers-Score0-8",
-      "id": "3d1b27afcd0a",
       "reconocida": true
     },
     {
@@ -1292,42 +824,6 @@
       "reconocida": false
     },
     {
-      "title": "Asistente para Seguimiento del Graduado y Empleabilidad(Alumni)",
-      "company": "Asistente para Seguimiento del Graduado y Empleabilidad(Alumni)",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-para-seguimiento-del-graduado-y-empleabilidadalumni-lima-norte-en-los-olivos-1703AAFF6C3E6BF961373E686DCF3405#lc=ListOffers-Score0-7",
-      "id": "4dbaf237f2a8",
-      "reconocida": false
-    },
-    {
-      "title": "Analista de Datos Junior",
-      "company": "Analista de Datos Junior",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-junior-en-lima-5F0F69FC2D5DA66161373E686DCF3405#lc=ListOffers-Score0-8",
-      "id": "7faebb2e26a7",
-      "reconocida": false
-    },
-    {
-      "title": "Paid Media Analyst Junior",
-      "company": "Paid Media Analyst Junior",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-paid-media-analyst-junior-en-lima-C652F0EFD080EFB261373E686DCF3405#lc=ListOffers-Score0-9",
-      "id": "267466360fec",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Investigaciones Metalúrgicas",
       "company": "Practicante de Investigaciones Metalúrgicas",
       "location": "Hace  2  días",
@@ -1338,30 +834,6 @@
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-investigaciones-metalurgicas-en-la-joya-CA075DBBE9DA18DA61373E686DCF3405#lc=ListOffers-Score3-1",
       "id": "979f6f24306b",
       "reconocida": true
-    },
-    {
-      "title": "Supervisor Jr de Operaciones de Saneamiento",
-      "company": "Supervisor Jr de Operaciones de Saneamiento",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-supervisor-jr-de-operaciones-de-saneamiento-planilla-completa-pueblo-libre-en-pueblo-libre-8881DABFA94736D561373E686DCF3405#lc=ListOffers-Score0-15",
-      "id": "bee82cbf30c1",
-      "reconocida": false
-    },
-    {
-      "title": "Ayudante de control de calidad",
-      "company": "Ayudante de control de calidad",
-      "location": "Hace  2  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 2,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ayudante-de-control-de-calidad-rubro-textil-en-san-juan-de-lurigancho-29A28735B075D81F61373E686DCF3405#lc=ListOffers-Score0-16",
-      "id": "0b7474066094",
-      "reconocida": false
     },
     {
       "title": "Practicante Pre profesional de Higiene",
@@ -1472,30 +944,6 @@
       "reconocida": false
     },
     {
-      "title": "Analista de Data Junior  Python, SQL, Power BI e Inteligencia Artificial",
-      "company": "Analista de Data Junior  Python, SQL, Power BI e Inteligencia Artificial",
-      "location": "Hace  3  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 3,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-data-junior-python-sql-power-bi-e-inteligencia-artificial-estudiantes-y-egresados-desarrolla-proyectos-de-data-ia-cloud-y-automatizacion-en-lima-021C14A8A6ED1C6261373E686DCF3405#lc=ListOffers-Score0-3",
-      "id": "63158e33baff",
-      "reconocida": true
-    },
-    {
-      "title": "Analista de procesos funcional",
-      "company": "Analista de procesos funcional",
-      "location": "Hace  3  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 3,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-procesos-funcional-en-lima-62A08AE2489C2C1561373E686DCF3405#lc=ListOffers-Score3-3",
-      "id": "cc53db6b6729",
-      "reconocida": false
-    },
-    {
       "title": "Practicante  de Remuneraciones",
       "company": "Practicante  de Remuneraciones",
       "location": "Hace  3  días",
@@ -1517,18 +965,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-logistica-control-de-inventarios-en-lima-80ABB2F6C939911761373E686DCF3405#lc=ListOffers-Score3-16",
       "id": "172c28e057cf",
-      "reconocida": false
-    },
-    {
-      "title": "Analista de Datos Junior (IT)",
-      "company": "Analista de Datos Junior (IT)",
-      "location": "Hace  3  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 3,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-datos-junior-it-en-lima-4E160688AE80F23E61373E686DCF3405#lc=ListOffers-Score0-9",
-      "id": "d7aa4ef77fd4",
       "reconocida": false
     },
     {
@@ -1592,18 +1028,6 @@
       "reconocida": false
     },
     {
-      "title": "Asistente de sistemas junior",
-      "company": "Asistente de sistemas junior",
-      "location": "Hace  3  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 3,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-sistemas-junior-en-lima-DF7525BF02345A2E61373E686DCF3405#lc=ListOffers-Score3-7",
-      "id": "d5e64d09df41",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Profesional  Ing. Industrial / Producción: Villa El Salvador",
       "company": "Practicante Profesional  Ing. Industrial / Producción: Villa El Salvador",
       "location": "Hace  3  días",
@@ -1652,42 +1076,6 @@
       "reconocida": false
     },
     {
-      "title": "Asistente Data Science - FSO Risk",
-      "company": "EY",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 4,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/asistente-data-science-fso-risk-at-ey-4503322196",
-      "id": "920f696fc6bb",
-      "reconocida": true
-    },
-    {
-      "title": "Trainee de Centro de Excelencia (Auditoría Financiera) - Lima",
-      "company": "EY",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 4,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/trainee-de-centro-de-excelencia-auditor%C3%ADa-financiera-lima-at-ey-4460676523",
-      "id": "33163d5a4ab4",
-      "reconocida": true
-    },
-    {
-      "title": "Asistente Junior de Investigación (Research)",
-      "company": "Coforge",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 4,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/asistente-junior-de-investigaci%C3%B3n-research-at-coforge-4504310734",
-      "id": "c2f3be1de30c",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Planeamiento Financiero",
       "company": "LUBA P ROSEN",
       "location": "Lima, Perú",
@@ -1709,30 +1097,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-data-en-lima-7FCA9DA6D9F7478061373E686DCF3405#lc=ListOffers-Score3-9",
       "id": "d268546910a8",
-      "reconocida": false
-    },
-    {
-      "title": "Practicante de Capacitación",
-      "company": "Practicante de Capacitación",
-      "location": "Hace  4  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 4,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-capacitacion-temporal-en-santiago-de-cao-6E079FF5AF289D1D61373E686DCF3405#lc=ListOffers-Score0-4",
-      "id": "4a060d91057b",
-      "reconocida": false
-    },
-    {
-      "title": "Analista de planeamiento comercial",
-      "company": "Analista de planeamiento comercial",
-      "location": "Hace  4  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 4,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-planeamiento-comercial-en-miraflores-9F8AEECC26A3207761373E686DCF3405#lc=ListOffers-Score3-4",
-      "id": "8bbf53dd6789",
       "reconocida": false
     },
     {
@@ -1796,18 +1160,6 @@
       "reconocida": false
     },
     {
-      "title": "Analista Senior de Planeamiento Financiero",
-      "company": "Analista Senior de Planeamiento Financiero",
-      "location": "Hace  4  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 4,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-senior-de-planeamiento-financiero-casa-andina-hoteles-en-miraflores-50881212A11B72FC61373E686DCF3405#lc=ListOffers-Score3-13",
-      "id": "19b6811d4662",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Profesional de Servicios Generales y Mantenimiento Eléctrico",
       "company": "Practicante Profesional de Servicios Generales y Mantenimiento Eléctrico",
       "location": "Hace  4  días",
@@ -1841,18 +1193,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-control-de-flota-pacasmayo-en-pacasmayo-B41B6C326251400F61373E686DCF3405#lc=ListOffers-Score4-6",
       "id": "11d69699c4f9",
-      "reconocida": false
-    },
-    {
-      "title": "Asistente social / Con o sin experiencia",
-      "company": "Asistente social / Con o sin experiencia",
-      "location": "Hace  4  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 4,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-social-con-o-sin-experiencia-modalidad-hibridad-lima-en-lima-AC217FCDF505BB6A61373E686DCF3405#lc=ListOffers-Score0-12",
-      "id": "ad465b581879",
       "reconocida": false
     },
     {
@@ -1940,39 +1280,15 @@
       "reconocida": true
     },
     {
-      "title": "Trainee de Auditoría Financiera",
-      "company": "EY",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/trainee-de-auditor%C3%ADa-financiera-at-ey-4424689345",
-      "id": "a30326611f26",
-      "reconocida": true
-    },
-    {
-      "title": "Auditor Interno",
-      "company": "Sodimac",
+      "title": "Practicante de Inteligencia Comercial",
+      "company": "Tottus",
       "location": "Lima, Perú",
       "platform": "LinkedIn",
-      "area": "Auditoría",
+      "area": "Data Science",
       "days": 5,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/auditor-interno-at-sodimac-4490095088",
-      "id": "65435e110b4b",
-      "reconocida": true
-    },
-    {
-      "title": "Auditor Senior",
-      "company": "Sodimac",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/auditor-senior-at-sodimac-4504176380",
-      "id": "42c59ff54288",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-de-inteligencia-comercial-at-tottus-4483737873",
+      "id": "9bfe656c4d6c",
       "reconocida": true
     },
     {
@@ -1988,15 +1304,15 @@
       "reconocida": true
     },
     {
-      "title": "Practicante de Inteligencia Comercial",
-      "company": "Tottus",
+      "title": "Practicante Preprofesional de Producto",
+      "company": "Seguros Falabella Perú",
       "location": "Lima, Perú",
       "platform": "LinkedIn",
-      "area": "Data Science",
+      "area": "Data Analytics",
       "days": 5,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-de-inteligencia-comercial-at-tottus-4483737873",
-      "id": "9bfe656c4d6c",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-producto-at-corredores-de-seguros-falabella-4484481876",
+      "id": "7347e7b3451f",
       "reconocida": true
     },
     {
@@ -2012,16 +1328,16 @@
       "reconocida": true
     },
     {
-      "title": "Jr Engineer, Process Data",
-      "company": "Metso",
-      "location": "Área metropolitana de Lima",
+      "title": "Auditor Interno",
+      "company": "Sodimac",
+      "location": "Lima, Perú",
       "platform": "LinkedIn",
-      "area": "Data Analytics",
+      "area": "Auditoría",
       "days": 5,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/jr-engineer-process-data-at-metso-4501852551",
-      "id": "7cd431649e85",
-      "reconocida": false
+      "url": "https://pe.linkedin.com/jobs/view/auditor-interno-at-sodimac-4490095088",
+      "id": "65435e110b4b",
+      "reconocida": true
     },
     {
       "title": "Practicante Preprofesional de Categorías",
@@ -2033,18 +1349,6 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-categor%C3%ADas-at-sodimac-4492277417",
       "id": "84ee83277776",
-      "reconocida": true
-    },
-    {
-      "title": "Practicante Preprofesional de Producto",
-      "company": "Seguros Falabella Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-producto-at-corredores-de-seguros-falabella-4484481876",
-      "id": "7347e7b3451f",
       "reconocida": true
     },
     {
@@ -2108,6 +1412,18 @@
       "reconocida": false
     },
     {
+      "title": "Practicante de Capacitación",
+      "company": "Practicante de Capacitación",
+      "location": "Hace  5  días",
+      "platform": "CompuTrabajo",
+      "area": "Data Analytics",
+      "days": 5,
+      "salary": "",
+      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-capacitacion-temporal-en-santiago-de-cao-6E079FF5AF289D1D61373E686DCF3405#lc=ListOffers-Score0-4",
+      "id": "4a060d91057b",
+      "reconocida": false
+    },
+    {
       "title": "Practicante de Cosecha",
       "company": "Practicante de Cosecha",
       "location": "Hace  5  días",
@@ -2117,18 +1433,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-cosecha-en-santiago-de-cao-BF8F5866BE2AE2FD61373E686DCF3405#lc=ListOffers-Score0-5",
       "id": "0b151f7680f0",
-      "reconocida": false
-    },
-    {
-      "title": "Asistente Administrativo de Operaciones",
-      "company": "Asistente Administrativo de Operaciones",
-      "location": "Hace  5  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativo-de-operaciones-en-lima-953FBB084E5E62A161373E686DCF3405#lc=ListOffers-Score3-7",
-      "id": "d969004987b5",
       "reconocida": false
     },
     {
@@ -2156,18 +1460,6 @@
       "reconocida": false
     },
     {
-      "title": "Salesforce Admin Junior",
-      "company": "Salesforce Admin Junior",
-      "location": "Hace  5  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-salesforce-admin-junior-en-miraflores-977231D65B1BC23461373E686DCF3405#lc=ListOffers-Score0-13",
-      "id": "5c7a0f4f5a09",
-      "reconocida": true
-    },
-    {
       "title": "Practicantes de Sistemas / Desarrollo / Automatización / Gestión de Datos / Informatica",
       "company": "Practicantes de Sistemas / Desarrollo / Automatización / Gestión de Datos / Informatica",
       "location": "Hace  5  días",
@@ -2177,18 +1469,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicantes-de-ti-sistemas-desarrollo-automatizacion-gestion-de-datos-informatica-empresa-comercial-trujillo-en-trujillo-F9AC21B4B5B957FE61373E686DCF3405#lc=ListOffers-Score0-14",
       "id": "5ddaa5669e6c",
-      "reconocida": false
-    },
-    {
-      "title": "Analista Jr. de datos BI",
-      "company": "Analista Jr. de datos BI",
-      "location": "Hace  5  días",
-      "platform": "CompuTrabajo",
-      "area": "BI",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-jr-de-datos-bi-inteligencia-comercial-en-magdalena-del-mar-EEAEAFA3983E5D9C61373E686DCF3405#lc=ListOffers-Score0-6",
-      "id": "58aab4a1b9ba",
       "reconocida": false
     },
     {
@@ -2204,18 +1484,6 @@
       "reconocida": false
     },
     {
-      "title": "Project Manager Junior de Marketing",
-      "company": "Project Manager Junior de Marketing",
-      "location": "Hace  5  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-project-manager-junior-de-marketing-vulcano-ate-en-ate-B99FFCAC1C2920D261373E686DCF3405#lc=ListOffers-Score0-19",
-      "id": "996f6df6fac1",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Planeamiento Financiero",
       "company": "Practicante de Planeamiento Financiero",
       "location": "Hace  5  días",
@@ -2225,18 +1493,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-planeamiento-financiero-en-miraflores-4CE27ECE399D9C1C61373E686DCF3405#lc=ListOffers-Score3-2",
       "id": "3030d201ec6e",
-      "reconocida": false
-    },
-    {
-      "title": "Analista de Costos Logísticos",
-      "company": "Analista de Costos Logísticos",
-      "location": "Hace  5  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-costos-logisticos-disponibilidad-inmediata-en-callao-2C7F5CE16BF32B6D61373E686DCF3405#lc=ListOffers-Score3-19",
-      "id": "df274912edfa",
       "reconocida": false
     },
     {
@@ -2252,18 +1508,6 @@
       "reconocida": true
     },
     {
-      "title": "Analista MIS Cobranzas",
-      "company": "Scotiabank",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 6,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/analista-mis-cobranzas-at-scotiabank-4502492109",
-      "id": "dd97dd651433",
-      "reconocida": true
-    },
-    {
       "title": "Asistente de Control Interno /Auditor Jr",
       "company": "Comunidad Delosi",
       "location": "Lima, Perú",
@@ -2276,18 +1520,6 @@
       "reconocida": false
     },
     {
-      "title": "Internal Auditor",
-      "company": "Solvo Global",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 6,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/internal-auditor-at-solvo-global-4502040290",
-      "id": "a87a49087b0f",
-      "reconocida": false
-    },
-    {
       "title": "Practicante profesional de informes",
       "company": "Cobra Perú",
       "location": "Lima, Perú",
@@ -2297,18 +1529,6 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-de-informes-at-cobra-per%C3%BA-4503486866",
       "id": "938b4a755174",
-      "reconocida": false
-    },
-    {
-      "title": "Técnico de Revenue Management",
-      "company": "cbc Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 6,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/t%C3%A9cnico-de-revenue-management-at-cbc-per%C3%BA-4503481217",
-      "id": "17de89f6da72",
       "reconocida": false
     },
     {
@@ -2345,18 +1565,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-analisis-de-datos-de-produccioning-industrial-ing-sistemasing-textil-en-puente-piedra-10C8B148516421BE61373E686DCF3405#lc=ListOffers-Score3-15",
       "id": "f44fc04af858",
-      "reconocida": false
-    },
-    {
-      "title": "Jefe de Planeamiento Financiero",
-      "company": "Jefe de Planeamiento Financiero",
-      "location": "Hace  6  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 6,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-jefe-de-planeamiento-financiero-en-miraflores-5CDB0DFD1B6286DC61373E686DCF3405#lc=ListOffers-Score3-16",
-      "id": "606bbb86db8d",
       "reconocida": false
     },
     {
@@ -2432,30 +1640,6 @@
       "reconocida": false
     },
     {
-      "title": "Coordinador(a) de Atención al Estudiante/ Puente Piedra",
-      "company": "Coordinador(a) de Atención al Estudiante/ Puente Piedra",
-      "location": "Hace  6  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 6,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-de-atencion-al-estudiante-puente-piedra-en-puente-piedra-9624F1248D09B85261373E686DCF3405#lc=ListOffers-Score0-15",
-      "id": "6b816a2102ed",
-      "reconocida": false
-    },
-    {
-      "title": "Programador Junior",
-      "company": "Programador Junior",
-      "location": "Hace  6  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 6,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programador-junior-analista-de-desarrollo-e-innovacion-tecnologica-en-lurigancho-30878E342F349F7861373E686DCF3405#lc=ListOffers-Score0-16",
-      "id": "51ec2090e45a",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Relaciones Comunitarias.",
       "company": "Practicante de Relaciones Comunitarias.",
       "location": "Hace  6  días",
@@ -2489,18 +1673,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-profesional-de-seleccion-en-san-isidro-E78F93AA7ACE0A9261373E686DCF3405#lc=ListOffers-Score3-13",
       "id": "4e83d847f5bb",
-      "reconocida": false
-    },
-    {
-      "title": "UBER - Junior PM/Data-Analyst",
-      "company": "Concentrix",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 7,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/uber-junior-pm-data-analyst-at-concentrix-4493050887",
-      "id": "63111bbf1399",
       "reconocida": false
     },
     {
@@ -2576,30 +1748,6 @@
       "reconocida": false
     },
     {
-      "title": "Asistente de recursos humanos exp. en empresas industriales",
-      "company": "Asistente de recursos humanos exp. en empresas industriales",
-      "location": "Hace  7  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 7,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-recursos-humanos-exp-en-empresas-industriales-en-san-juan-de-lurigancho-3A65DCCD5EA3760661373E686DCF3405#lc=ListOffers-Score3-12",
-      "id": "388bb13ebb09",
-      "reconocida": false
-    },
-    {
-      "title": "Oportunidad Laboral: Docencia, Tecnología, Negocios, Ventas y Servicios",
-      "company": "Oportunidad Laboral: Docencia, Tecnología, Negocios, Ventas y Servicios",
-      "location": "Hace  7  días",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 7,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-docentes-ejecutivo-de-ventas-mantenimiento-y-practicante-de-audiovisual-y-contenido-digital-en-trujillo-30F775B03CEB200961373E686DCF3405#lc=ListOffers-Score3-2",
-      "id": "7c73e6c0750b",
-      "reconocida": false
-    },
-    {
       "title": "Egresado o Bachiller de Farmacia y Bioquímica / Practicas/ Ate",
       "company": "Egresado o Bachiller de Farmacia y Bioquímica / Practicas/ Ate",
       "location": "Hace  7  días",
@@ -2609,18 +1757,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-egresado-o-bachiller-de-farmacia-y-bioquimica-practicas-ate-laboratorio-farmaceutico-en-ate-8465C93C7E35FA9561373E686DCF3405#lc=ListOffers-Score3-6",
       "id": "64ca27226388",
-      "reconocida": false
-    },
-    {
-      "title": "Risk roles (Future Opportunities)",
-      "company": "Paysafe",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Riesgos",
-      "days": 8,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/risk-roles-future-opportunities-at-paysafe-4494075680",
-      "id": "5ee985b5e60a",
       "reconocida": false
     },
     {
@@ -2660,18 +1796,6 @@
       "reconocida": true
     },
     {
-      "title": "ANALISTA UNIVERSIDAD AUTÓNOMA DEL PERÚ",
-      "company": "Evaluar",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 8,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/analista-universidad-aut%C3%B3noma-del-per%C3%BA-at-evaluar-4502657884",
-      "id": "ce6563dcd2ff",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Procesos y Calidad",
       "company": "nuam",
       "location": "Lima, Perú",
@@ -2682,18 +1806,6 @@
       "url": "https://pe.linkedin.com/jobs/view/practicante-de-procesos-y-calidad-at-nuam-4502223660",
       "id": "c0f633ad53f9",
       "reconocida": false
-    },
-    {
-      "title": "Auditor Interno - Corporativo",
-      "company": "Compañía de Minas Buenaventura",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 9,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/auditor-interno-corporativo-at-compa%C3%B1%C3%ADa-de-minas-buenaventura-4500351173",
-      "id": "399757531c1b",
-      "reconocida": true
     },
     {
       "title": "PRACTICANTE DE SFE",
@@ -2720,28 +1832,16 @@
       "reconocida": true
     },
     {
-      "title": "Ejecutivo de Estudios de Mercado / Consumer Insight",
-      "company": "NGR S.A.",
+      "title": "Auditor Interno - Corporativo",
+      "company": "Compañía de Minas Buenaventura",
       "location": "Lima, Perú",
       "platform": "LinkedIn",
-      "area": "Data Analytics",
+      "area": "Auditoría",
       "days": 9,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/ejecutivo-de-estudios-de-mercado-consumer-insight-at-ngr-s-a-4495859408",
-      "id": "d4a1a39e4b1a",
-      "reconocida": false
-    },
-    {
-      "title": "Consultor Jr Growth y GEO",
-      "company": "Universia Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 9,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/consultor-jr-growth-y-geo-at-universia-per%C3%BA-4501232970",
-      "id": "80e8bf457529",
-      "reconocida": false
+      "url": "https://pe.linkedin.com/jobs/view/auditor-interno-corporativo-at-compa%C3%B1%C3%ADa-de-minas-buenaventura-4500351173",
+      "id": "399757531c1b",
+      "reconocida": true
     },
     {
       "title": "PRACTICANTE PROFESIONAL DE PROYECTO DE PERSONAS",
@@ -2768,30 +1868,6 @@
       "reconocida": false
     },
     {
-      "title": "Junior Forward Deployed AI Engineer - AI/ML & Data Track - Remote - Latin America",
-      "company": "FullStack",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 11,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/junior-forward-deployed-ai-engineer-ai-ml-data-track-remote-latin-america-at-fullstack-4493221382",
-      "id": "33a0a4264759",
-      "reconocida": false
-    },
-    {
-      "title": "Encuestador",
-      "company": "NielsenIQ",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 11,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/encuestador-at-nielseniq-4467593390",
-      "id": "306ae98f5ed9",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Proyectos",
       "company": "Falabella Perú",
       "location": "Lima, Perú",
@@ -2813,18 +1889,6 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-de-compliance-an%C3%A1lisis-de-datos-at-gallagher-4468244986",
       "id": "d01e128108ed",
-      "reconocida": false
-    },
-    {
-      "title": "Machine Learning Engineer Senior",
-      "company": "FRACTAL",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 12,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/machine-learning-engineer-senior-at-fractal-4499512650",
-      "id": "a81b6a793254",
       "reconocida": false
     },
     {
@@ -2864,30 +1928,6 @@
       "reconocida": true
     },
     {
-      "title": "Analista datos Junior",
-      "company": "Inetum",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 13,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/analista-datos-junior-at-inetum-4492060231",
-      "id": "37804570a70d",
-      "reconocida": false
-    },
-    {
-      "title": "Practicante Preprofesional de Siniestros - Reaseguros",
-      "company": "Gallagher",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 13,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-siniestros-reaseguros-at-gallagher-4500606362",
-      "id": "93d8d2db5e7b",
-      "reconocida": false
-    },
-    {
       "title": "Practicante Pre Profesional de Cumplimiento",
       "company": "Astara",
       "location": "Lima, Perú",
@@ -2897,18 +1937,6 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-pre-profesional-de-cumplimiento-at-astara-4501080061",
       "id": "6b0c90886b41",
-      "reconocida": false
-    },
-    {
-      "title": "Practicante de Compliance",
-      "company": "Gallagher",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 13,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-de-compliance-at-gallagher-4500606369",
-      "id": "77b2ca28c9ea",
       "reconocida": false
     },
     {
@@ -2924,27 +1952,27 @@
       "reconocida": false
     },
     {
-      "title": "Asistente de Estrategias de Riesgos de Crédito",
-      "company": "Caja Cencosud Scotiabank",
+      "title": "Practicante de Compliance",
+      "company": "Gallagher",
       "location": "Lima, Perú",
       "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 15,
+      "area": "Auditoría",
+      "days": 13,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/asistente-de-estrategias-de-riesgos-de-cr%C3%A9dito-at-caja-cencosud-scotiabank-4499482581",
-      "id": "8e668c948043",
-      "reconocida": true
+      "url": "https://pe.linkedin.com/jobs/view/practicante-de-compliance-at-gallagher-4500606369",
+      "id": "77b2ca28c9ea",
+      "reconocida": false
     },
     {
-      "title": "Analista de Marketing / Cercado de Lima",
-      "company": "MOLITALIA S.A.",
+      "title": "Práctica Distribución Institucional - Perú",
+      "company": "LarrainVial",
       "location": "Lima, Perú",
       "platform": "LinkedIn",
       "area": "Data Analytics",
-      "days": 15,
+      "days": 14,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/analista-de-marketing-cercado-de-lima-at-molitalia-s-a-4499472813",
-      "id": "1df3d20893b7",
+      "url": "https://pe.linkedin.com/jobs/view/pr%C3%A1ctica-distribuci%C3%B3n-institucional-per%C3%BA-at-larrainvial-4497997995",
+      "id": "aa9a406c6433",
       "reconocida": false
     },
     {
@@ -2972,39 +2000,15 @@
       "reconocida": false
     },
     {
-      "title": "Analista de Data Junior  Python, SQL, Power BI e Inteligencia Artificial",
-      "company": "Target Marketing Outsourcing Force",
+      "title": "Práctica Profesional Contabilidad-Impuestos",
+      "company": "Etex",
       "location": "Lima, Perú",
       "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 18,
+      "area": "Data Analytics",
+      "days": 19,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/analista-de-data-junior-python-sql-power-bi-e-inteligencia-artificial-at-target-marketing-outsourcing-force-4498901521",
-      "id": "bc9cd058b887",
-      "reconocida": false
-    },
-    {
-      "title": "Auditor Senior",
-      "company": "Banco Falabella Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 18,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/auditor-senior-at-banco-falabella-per%C3%BA-4498932397",
-      "id": "2c37c5a7a372",
-      "reconocida": true
-    },
-    {
-      "title": "Analista en IA",
-      "company": "WIN Internet",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 18,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/analista-en-ia-at-win-internet-4498840951",
-      "id": "3465a942476d",
+      "url": "https://pe.linkedin.com/jobs/view/pr%C3%A1ctica-profesional-contabilidad-impuestos-at-etex-4497575209",
+      "id": "36794e5760a5",
       "reconocida": false
     },
     {
@@ -3029,18 +2033,6 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/auditor-interno-at-sigma-4497563585",
       "id": "ea3855eaf5c1",
-      "reconocida": false
-    },
-    {
-      "title": "Accounting Intern",
-      "company": "The Estée Lauder Companies Inc.",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 19,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/accounting-intern-at-the-est%C3%A9e-lauder-companies-inc-4497143223",
-      "id": "9246344dcb13",
       "reconocida": false
     },
     {
@@ -3128,6 +2120,18 @@
       "reconocida": false
     },
     {
+      "title": "Practicante de Consultoría Financiera",
+      "company": "EY",
+      "location": "Área metropolitana de Lima",
+      "platform": "LinkedIn",
+      "area": "Data Analytics",
+      "days": 21,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-de-consultor%C3%ADa-financiera-at-ey-4471542017",
+      "id": "0b6427e0a246",
+      "reconocida": true
+    },
+    {
       "title": "Practicante Profesional Control Inmobiliario",
       "company": "Petroamérica",
       "location": "Lima, Perú",
@@ -3150,18 +2154,6 @@
       "url": "https://pe.linkedin.com/jobs/view/practicante-de-gtb-sales-at-santander-per%C3%BA-4495414536",
       "id": "961579ddb81b",
       "reconocida": false
-    },
-    {
-      "title": "Practicante de Consultoría Financiera",
-      "company": "EY",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 21,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-de-consultor%C3%ADa-financiera-at-ey-4471542017",
-      "id": "0b6427e0a246",
-      "reconocida": true
     },
     {
       "title": "Data Intern",
@@ -3188,54 +2180,6 @@
       "reconocida": false
     },
     {
-      "title": "CREDIT RISK MODELER I",
-      "company": "Banco de Crédito BCP",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Riesgos",
-      "days": 22,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/credit-risk-modeler-i-at-banco-de-cr%C3%A9dito-bcp-4497051966",
-      "id": "8d8d342cabc0",
-      "reconocida": true
-    },
-    {
-      "title": "CONSULTOR DATA SCIENCE LIMA",
-      "company": "Management Solutions",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 22,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/consultor-data-science-lima-at-management-solutions-4494874875",
-      "id": "d302c6a6f121",
-      "reconocida": false
-    },
-    {
-      "title": "Auditor Interno Senior",
-      "company": "San Fernando",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 22,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/auditor-interno-senior-at-san-fernando-4497068273",
-      "id": "02bcd009f70c",
-      "reconocida": true
-    },
-    {
-      "title": "Pasantía en Contabilidad, Nóminas, Auditoría y Consultoría",
-      "company": "Paredes, Cano y Asociados",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 22,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/pasant%C3%ADa-en-contabilidad-n%C3%B3minas-auditor%C3%ADa-y-consultor%C3%ADa-at-paredes-cano-y-asociados-4496752203",
-      "id": "2430c46700b5",
-      "reconocida": true
-    },
-    {
       "title": "Práctica de Inversiones",
       "company": "LarrainVial",
       "location": "Lima, Perú",
@@ -3248,30 +2192,6 @@
       "reconocida": false
     },
     {
-      "title": "Asistente de Auditoría Financiera",
-      "company": "PwC Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 23,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/asistente-de-auditor%C3%ADa-financiera-at-pwc-per%C3%BA-4496540418",
-      "id": "df99813c9b3e",
-      "reconocida": true
-    },
-    {
-      "title": "Asistente de Planeamiento Comercial y BI",
-      "company": "Expertia Travel",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 23,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/asistente-de-planeamiento-comercial-y-bi-at-expertia-travel-4494800167",
-      "id": "0b3c23006f10",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Computación Cuántica",
       "company": "NTT DATA Europe & Latam",
       "location": "Lima, Perú",
@@ -3281,30 +2201,6 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-de-computaci%C3%B3n-cu%C3%A1ntica-at-ntt-data-europe-latam-4496234352",
       "id": "6502626c3a4a",
-      "reconocida": true
-    },
-    {
-      "title": "Asistente de Auditoría Financiera",
-      "company": "KPMG en Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 26,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/asistente-de-auditor%C3%ADa-financiera-at-kpmg-en-per%C3%BA-4494209598",
-      "id": "8cdd11493623",
-      "reconocida": true
-    },
-    {
-      "title": "Analista de auditoría",
-      "company": "AFP Integra",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Auditoría",
-      "days": 26,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/analista-de-auditor%C3%ADa-at-afp-integra-4495829197",
-      "id": "e1ef7a81473f",
       "reconocida": true
     },
     {
@@ -3332,6 +2228,18 @@
       "reconocida": false
     },
     {
+      "title": "Practicante Profesional Compensaciones y Beneficios",
+      "company": "Volcan Compañía Minera",
+      "location": "Lima, Perú",
+      "platform": "LinkedIn",
+      "area": "Data Analytics",
+      "days": 29,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-compensaciones-y-beneficios-at-volcan-compa%C3%B1%C3%ADa-minera-4494410225",
+      "id": "4f72738e4198",
+      "reconocida": true
+    },
+    {
       "title": "Practicante profesional Demand Planning IT/ID",
       "company": "LG Electronics",
       "location": "Lima, Perú",
@@ -3341,18 +2249,6 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-demand-planning-it-id-at-lg-electronics-4494731535",
       "id": "e2a84b77d272",
-      "reconocida": false
-    },
-    {
-      "title": "Practicante Pre o Profesional Comercial",
-      "company": "Practicante Pre o Profesional Comercial",
-      "location": "Hace  48  minutos",
-      "platform": "CompuTrabajo",
-      "area": "Data Science",
-      "days": 30,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-pre-o-profesional-comercial-miraflores-en-miraflores-A5C549781D7EE6FF61373E686DCF3405#lc=ListOffers-Score3-0",
-      "id": "1b7fdb6ca8f1",
       "reconocida": false
     },
     {
@@ -3380,30 +2276,6 @@
       "reconocida": false
     },
     {
-      "title": "Administrador/a",
-      "company": "Administrador/a",
-      "location": "Hace  7  minutos",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 30,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administradora-junior-en-arequipa-BB85440E35C7D4ED61373E686DCF3405#lc=ListOffers-Score0-16",
-      "id": "ae5fb6eb8035",
-      "reconocida": false
-    },
-    {
-      "title": "Coordinador(a) Junior de Operaciones",
-      "company": "Coordinador(a) Junior de Operaciones",
-      "location": "Hace  49  minutos",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 30,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinadora-junior-de-operaciones-trade-marketing-en-miraflores-8A59C3A0BEDC7A8B61373E686DCF3405#lc=ListOffers-Score0-17",
-      "id": "a05d62cdc543",
-      "reconocida": false
-    },
-    {
       "title": "practicante administracion de negocios internacionales",
       "company": "practicante administracion de negocios internacionales",
       "location": "4 de diciembre",
@@ -3425,18 +2297,6 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-practicante-de-control-de-calidad-turno-diurno-en-jose-luis-bustamante-y-rivero-2C130CD085CB2B8861373E686DCF3405#lc=ListOffers-Score4-9",
       "id": "0e5252927877",
-      "reconocida": false
-    },
-    {
-      "title": "Analista de Operaciones / Analista de Datos Jr /Excel Avanzado / S/2200 + bono S/300",
-      "company": "Analista de Operaciones / Analista de Datos Jr /Excel Avanzado / S/2200 + bono S/300",
-      "location": "14 de diciembre",
-      "platform": "CompuTrabajo",
-      "area": "Data Analytics",
-      "days": 30,
-      "salary": "",
-      "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-operaciones-analista-de-datos-jr-excel-avanzado-s2200-bono-s300-en-lima-0A4FE10E80ECB2BE61373E686DCF3405#lc=ListOffers-Score0-7",
-      "id": "1834ff11e434",
       "reconocida": false
     }
   ]
