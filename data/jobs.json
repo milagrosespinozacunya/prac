@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-23 19:39",
-  "total": 191,
+  "updated": "2026-12-23 19:50",
+  "total": 233,
   "platforms": [
-    "CompuTrabajo",
-    "LinkedIn"
+    "LinkedIn",
+    "Bumeran",
+    "CompuTrabajo"
   ],
-  "companies": 170,
+  "companies": 187,
   "jobs": [
     {
       "title": "Fraud Operations Intern (Practicante de Prevención de Fraude)",
@@ -17,6 +18,18 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/fraud-operations-intern-practicante-de-prevenci%C3%B3n-de-fraude-at-sezzle-4505952356",
       "id": "47f6637400ae",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Buyers & Allocators (Planeamiento Comercial y Gestión de Inventario)",
+      "company": "Skechers",
+      "location": "Área metropolitana de Lima",
+      "platform": "LinkedIn",
+      "area": "Data Science",
+      "days": 0,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-de-buyers-allocators-planeamiento-comercial-y-gesti%C3%B3n-de-inventario-at-skechers-4489654284",
+      "id": "c4c19f215e51",
       "reconocida": false
     },
     {
@@ -66,18 +79,6 @@
       "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-de-prevenci%C3%B3n-y-riesgos-at-grupo-falabella-4497280663",
       "id": "22b2c5323a12",
       "reconocida": true
-    },
-    {
-      "title": "Practicante Profesional de Buyers & Allocators (Planeamiento Comercial y Gestión de Inventario)",
-      "company": "Skechers",
-      "location": "Área metropolitana de Lima",
-      "platform": "LinkedIn",
-      "area": "Data Science",
-      "days": 0,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-de-buyers-allocators-planeamiento-comercial-y-gesti%C3%B3n-de-inventario-at-skechers-4489654284",
-      "id": "c4c19f215e51",
-      "reconocida": false
     },
     {
       "title": "Practicante Pre o Profesional Comercial",
@@ -322,7 +323,7 @@
     {
       "title": "Practicante Profesional de Economía",
       "company": "Practicante Profesional de Economía",
-      "location": "Hace  22  horas",
+      "location": "Hace  23  horas",
       "platform": "CompuTrabajo",
       "area": "Data Analytics",
       "days": 0,
@@ -1304,18 +1305,6 @@
       "reconocida": true
     },
     {
-      "title": "Practicante Preprofesional de Producto",
-      "company": "Seguros Falabella Perú",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 5,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-producto-at-corredores-de-seguros-falabella-4484481876",
-      "id": "7347e7b3451f",
-      "reconocida": true
-    },
-    {
       "title": "Analista de Control Interno",
       "company": "Falabella Perú",
       "location": "Lima, Perú",
@@ -1349,6 +1338,18 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-categor%C3%ADas-at-sodimac-4492277417",
       "id": "84ee83277776",
+      "reconocida": true
+    },
+    {
+      "title": "Practicante Preprofesional de Producto",
+      "company": "Seguros Falabella Perú",
+      "location": "Lima, Perú",
+      "platform": "LinkedIn",
+      "area": "Data Analytics",
+      "days": 5,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-producto-at-corredores-de-seguros-falabella-4484481876",
+      "id": "7347e7b3451f",
       "reconocida": true
     },
     {
@@ -1506,6 +1507,18 @@
       "url": "https://pe.linkedin.com/jobs/view/practicante-pre-profesional-business-risk-management-at-scotiabank-4502479530",
       "id": "ccd733730cbe",
       "reconocida": true
+    },
+    {
+      "title": "Internal Auditor",
+      "company": "Solvo Global",
+      "location": "Lima, Perú",
+      "platform": "LinkedIn",
+      "area": "Auditoría",
+      "days": 6,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/internal-auditor-at-solvo-global-4502040290",
+      "id": "a87a49087b0f",
+      "reconocida": false
     },
     {
       "title": "Asistente de Control Interno /Auditor Jr",
@@ -1676,18 +1689,6 @@
       "reconocida": false
     },
     {
-      "title": "Practicante Pre Profesional Riesgos Wealth Management",
-      "company": "Scotiabank",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Riesgos",
-      "days": 7,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-pre-profesional-riesgos-wealth-management-at-scotiabank-4492895552",
-      "id": "ab3867e17e6d",
-      "reconocida": true
-    },
-    {
       "title": "Practicante de Compensaciones - Data Analytics",
       "company": "Grupo Gloria",
       "location": "Lima, Perú",
@@ -1697,6 +1698,18 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/practicante-de-compensaciones-data-analytics-at-grupo-gloria-4503263621",
       "id": "ab43bb694a14",
+      "reconocida": true
+    },
+    {
+      "title": "Practicante Pre Profesional Riesgos Wealth Management",
+      "company": "Scotiabank",
+      "location": "Lima, Perú",
+      "platform": "LinkedIn",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/practicante-pre-profesional-riesgos-wealth-management-at-scotiabank-4492895552",
+      "id": "ab3867e17e6d",
       "reconocida": true
     },
     {
@@ -1757,6 +1770,498 @@
       "salary": "",
       "url": "https://pe.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-egresado-o-bachiller-de-farmacia-y-bioquimica-practicas-ate-laboratorio-farmaceutico-en-ate-8465C93C7E35FA9561373E686DCF3405#lc=ListOffers-Score3-6",
       "id": "64ca27226388",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Pre Profesional de Data | Auditoría",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "015bfb4e7f38",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Pre Profesional de Data Analytics y Automatización",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Data Analytics",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "859dfedabbd1",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Estadístico - Sede Emancipación",
+      "company": "Actualizado hace 2 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Data Analytics",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "7a4b8e49c802",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Data Science de Riesgo de Crédito - Sede Arequipa",
+      "company": "Publicado hace 6 horas",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Data Science",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "af1980e86ed0",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Data Analytics",
+      "company": "Actualizado hace 7 horas",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Data Analytics",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "e15c2f1a2405",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Data & Analytics Comercial / Ate",
+      "company": "Actualizado hace 13 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Data Science",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "66de13ce9e1c",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Actuarial",
+      "company": "Actualizado hace 14 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Actuarial",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "9368cba0f2cb",
+      "reconocida": false
+    },
+    {
+      "title": "PRACTICANTE PROFESIONAL PARA LA SUBGERENCIA ACTUARIAL",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Actuarial",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "8bb93e40d518",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Auditoría Interna",
+      "company": "Publicado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "12b23ae9ef78",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional | Auditoria Interna",
+      "company": "Publicado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "2a775082ac81",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Pre-Profesional de Auditoría Interna",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "7ee8e942e82a",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Auditoría",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "46e41ba9f6b2",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Auditoria | Minería y Servicios",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "7f477988e1df",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Auditoria Interna",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "3df387e263a3",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Comercial (BI) (Pre o Pro)",
+      "company": "Actualizado hace 5 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Data Science",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "d4f0b87bb334",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Análisis y Gestión de Clientes / Power BI intermedio",
+      "company": "Actualizado hace 11 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "b4c82f49a236",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante BI",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "15a042c7fdeb",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Pre-Profesional BI / Trujillo, La Libertad",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "f818528896f7",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de BI / Sanna Clinica El Golf",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "51d1792bba5f",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Planeamiento Operativo - BI",
+      "company": "Publicado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "935d5195789d",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Análisis y Gestión de Clientes / Power BI intermedio",
+      "company": "Publicado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "aff25a6fc00d",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Business Intelligence y Automatización",
+      "company": "Actualizado hace 7 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "f3e69fa585b3",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Business Intelligence",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "13a29cc103b9",
+      "reconocida": false
+    },
+    {
+      "title": "PRACTICANTE PROFESIONAL DE BUSINESS INTELLIGENCE",
+      "company": "Publicado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "BI",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "ab2590ead9d5",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Riesgos de Inversión",
+      "company": "Publicado hace 6 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "a19d6054ec2a",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Riesgos",
+      "company": "Actualizado hace 2 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "708861471519",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Riesgo Operacional",
+      "company": "Actualizado hace 2 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "1353b98a199a",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Riesgo Operacional",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "5fd6b748a0f2",
+      "reconocida": false
+    },
+    {
+      "title": "PRACTICANTE PROFESIONAL - DPTO. RIESGOS FINANCIEROS",
+      "company": "Actualizado hace 9 horas",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "6fac3c57bdbb",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Riesgo de Mercado y Liquidez - Sede Lima",
+      "company": "Publicado ayer",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "e68b13486bed",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Riesgo de Crédito Inmobiliario",
+      "company": "Actualizado hace 2 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Data Science",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "71ce6f42aa33",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Prevención de Riesgos / Ancash régimen 4x3",
+      "company": "Actualizado hace 6 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "a179d7850d39",
+      "reconocida": false
+    },
+    {
+      "title": "PRACTICANTE DE RIESGO FINANCIERO",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "812115136107",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Pre-Profesional de Riesgo",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Riesgos",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "39f309a2902e",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Risk & Compliance",
+      "company": "Actualizado hace 7 horas",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "23caa4c8d896",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Compliance",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "11489b244681",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Control Interno",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "7898b257fcaa",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Pre Profesional de Control Interno",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Auditoría",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "c087e78d7910",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante de Pricing y Revenue Management",
+      "company": "Actualizado hace 8 horas",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Comercial",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "5c4bc2b72c37",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Pricing",
+      "company": "Actualizado hace 6 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Comercial",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "c7ae19128caa",
+      "reconocida": false
+    },
+    {
+      "title": "Practicante Profesional de Pricing",
+      "company": "Actualizado hace más de 15 días",
+      "location": "Lima",
+      "platform": "Bumeran",
+      "area": "Comercial",
+      "days": 7,
+      "salary": "",
+      "url": "",
+      "id": "3ea3d5ea761a",
       "reconocida": false
     },
     {
@@ -1916,16 +2421,16 @@
       "reconocida": true
     },
     {
-      "title": "Scotia Summer Internship 2027",
-      "company": "Scotiabank",
+      "title": "Practicante Preprofesional de Siniestros - Reaseguros",
+      "company": "Gallagher",
       "location": "Lima, Perú",
       "platform": "LinkedIn",
-      "area": "Data Science",
+      "area": "Data Analytics",
       "days": 13,
       "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/scotia-summer-internship-2027-at-scotiabank-4499709596",
-      "id": "6d90277a9e15",
-      "reconocida": true
+      "url": "https://pe.linkedin.com/jobs/view/practicante-preprofesional-de-siniestros-reaseguros-at-gallagher-4500606362",
+      "id": "93d8d2db5e7b",
+      "reconocida": false
     },
     {
       "title": "Practicante Pre Profesional de Cumplimiento",
@@ -1964,18 +2469,6 @@
       "reconocida": false
     },
     {
-      "title": "Práctica Distribución Institucional - Perú",
-      "company": "LarrainVial",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 14,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/pr%C3%A1ctica-distribuci%C3%B3n-institucional-per%C3%BA-at-larrainvial-4497997995",
-      "id": "aa9a406c6433",
-      "reconocida": false
-    },
-    {
       "title": "Practicante de Marketing Corporativo",
       "company": "Urbanova",
       "location": "Lima, Perú",
@@ -2009,6 +2502,18 @@
       "salary": "",
       "url": "https://pe.linkedin.com/jobs/view/pr%C3%A1ctica-profesional-contabilidad-impuestos-at-etex-4497575209",
       "id": "36794e5760a5",
+      "reconocida": false
+    },
+    {
+      "title": "Accounting Intern",
+      "company": "The Estée Lauder Companies Inc.",
+      "location": "Área metropolitana de Lima",
+      "platform": "LinkedIn",
+      "area": "Data Analytics",
+      "days": 19,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/accounting-intern-at-the-est%C3%A9e-lauder-companies-inc-4497143223",
+      "id": "9246344dcb13",
       "reconocida": false
     },
     {
@@ -2180,6 +2685,18 @@
       "reconocida": false
     },
     {
+      "title": "Pasantía en Contabilidad, Nóminas, Auditoría y Consultoría",
+      "company": "Paredes, Cano y Asociados",
+      "location": "Lima, Perú",
+      "platform": "LinkedIn",
+      "area": "Auditoría",
+      "days": 22,
+      "salary": "",
+      "url": "https://pe.linkedin.com/jobs/view/pasant%C3%ADa-en-contabilidad-n%C3%B3minas-auditor%C3%ADa-y-consultor%C3%ADa-at-paredes-cano-y-asociados-4496752203",
+      "id": "2430c46700b5",
+      "reconocida": true
+    },
+    {
       "title": "Práctica de Inversiones",
       "company": "LarrainVial",
       "location": "Lima, Perú",
@@ -2226,18 +2743,6 @@
       "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-de-transformaci%C3%B3n-y-procesos-at-telef%C3%B3nica-4494946963",
       "id": "1ddaaf544c62",
       "reconocida": false
-    },
-    {
-      "title": "Practicante Profesional Compensaciones y Beneficios",
-      "company": "Volcan Compañía Minera",
-      "location": "Lima, Perú",
-      "platform": "LinkedIn",
-      "area": "Data Analytics",
-      "days": 29,
-      "salary": "",
-      "url": "https://pe.linkedin.com/jobs/view/practicante-profesional-compensaciones-y-beneficios-at-volcan-compa%C3%B1%C3%ADa-minera-4494410225",
-      "id": "4f72738e4198",
-      "reconocida": true
     },
     {
       "title": "Practicante profesional Demand Planning IT/ID",
