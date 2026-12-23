@@ -140,6 +140,35 @@ AREA_RULES = [
 ]
 
 
+def is_practicante(title: str) -> bool:
+    """Verifica si el puesto es realmente de practicante/prácticas."""
+    t = title.lower()
+
+    # Palabras que indican que NO es practicante (descartarlo)
+    excluir = [
+        "senior", " sr ", " sr.", "líder", "lider", "lead",
+        "jefe", "gerente", "manager", "director", "directora",
+        "coordinador", "coordinadora", "especialista",
+        "supervisor", "supervisora", "consultor senior",
+        "arquitecto", "ingeniero senior", "principal",
+    ]
+    if any(ex in t or t.endswith(ex.strip()) for ex in excluir):
+        return False
+
+    # Palabras que indican que SÍ es practicante
+    keywords_ok = [
+        "practicante", "practica", "prácticas", "práctica",
+        "practicas", "pre profesional", "pre-profesional",
+        "preprofesional", "intern", "trainee", "becario",
+        "becaria", "pasante", "pasantia", "pasantía",
+        "aprendiz", "estudiante", "universitario",
+        "universitaria", "programa joven", "joven talento",
+        "joven profesional", "programa trainee",
+        "programa semilla", "semillero",
+    ]
+    return any(kw in t for kw in keywords_ok)
+
+
 def classify_area(title: str, desc: str = "") -> str:
     """Clasifica un puesto en un area basado en titulo y descripcion."""
     text = f"{title} {desc}".lower()
@@ -485,6 +514,165 @@ def scrape_bumeran(keyword: str) -> list:
     return jobs
 
 
+def scrape_jooble(keyword: str) -> list:
+    """Busca en Jooble Peru (agregador de empleos)."""
+    jobs = []
+    # Jooble tiene una API publica para buscar
+    url = "https://pe.jooble.org/api/"
+    # Tambien podemos scrapear la pagina directamente
+    encoded_kw = quote_plus(keyword)
+    page_url = f"https://pe.jooble.org/SearchResult?ukw={encoded_kw}&rgns=Lima"
+
+    try:
+        resp = requests.get(page_url, headers=HEADERS, timeout=15)
+        if resp.status_code != 200:
+            return jobs
+
+        soup = BeautifulSoup(resp.text, "html.parser")
+
+        # Jooble embeds job data in script tags as JSON
+        scripts = soup.find_all("script")
+        for script in scripts:
+            text = script.string or ""
+            # Buscar datos de empleos en JSON embebido
+            if '"vacancies"' in text or '"items"' in text:
+                # Extraer array de empleos
+                match = re.search(r'"items"\s*:\s*(\[.*?\])\s*[,}]', text, re.DOTALL)
+                if not match:
+                    match = re.search(r'"vacancies"\s*:\s*(\[.*?\])\s*[,}]', text, re.DOTALL)
+                if match:
+                    try:
+                        items = json.loads(match.group(1))
+                        for item in items:
+                            title = item.get("title", "").replace("<b>", "").replace("</b>", "")
+                            company = item.get("company", "Empresa")
+                            location = item.get("location", "Lima")
+                            href = item.get("link", "") or item.get("url", "")
+                            salary = item.get("salary", "")
+                            date_text = item.get("date", "") or item.get("updated", "")
+
+                            if not title:
+                                continue
+
+                            days = 7
+                            if date_text:
+                                days = parse_relative_date(date_text)
+
+                            jobs.append({
+                                "title": title,
+                                "company": company,
+                                "location": location,
+                                "platform": "Jooble",
+                                "area": classify_area(title),
+                                "days": max(0, days),
+                                "salary": salary if salary else "",
+                                "url": href,
+                                "id": job_id(title, company),
+                                "reconocida": is_empresa_reconocida(company),
+                            })
+                    except json.JSONDecodeError:
+                        pass
+
+        # Fallback: parsear HTML directamente
+        if not jobs:
+            cards = soup.find_all("article") or soup.find_all("div", class_=re.compile(r"vacancy|job"))
+            for card in cards:
+                title_el = card.find("a", class_=re.compile(r"link|title")) or card.find("h2") or card.find("a", href=True)
+                company_el = card.find("span", class_=re.compile(r"company|employer"))
+                date_el = card.find("span", class_=re.compile(r"date|time"))
+
+                if not title_el:
+                    continue
+
+                title = title_el.get_text(strip=True)
+                if not title or len(title) < 5:
+                    continue
+
+                company = company_el.get_text(strip=True) if company_el else "Empresa"
+                href = title_el.get("href", "")
+                if href and not href.startswith("http"):
+                    href = urljoin("https://pe.jooble.org", href)
+
+                days = 7
+                if date_el:
+                    days = parse_relative_date(date_el.get_text(strip=True))
+
+                jobs.append({
+                    "title": title,
+                    "company": company,
+                    "location": "Lima",
+                    "platform": "Jooble",
+                    "area": classify_area(title),
+                    "days": max(0, days),
+                    "salary": "",
+                    "url": href,
+                    "id": job_id(title, company),
+                    "reconocida": is_empresa_reconocida(company),
+                })
+
+    except Exception as e:
+        print(f"  [Jooble] Error buscando '{keyword}': {e}")
+
+    time.sleep(1.5)
+    return jobs
+
+
+def scrape_talento_peru(keyword: str) -> list:
+    """Busca en Talento Peru (portal del Estado peruano)."""
+    jobs = []
+    encoded_kw = quote_plus(keyword)
+    url = f"https://app.servir.gob.pe/DifsionOfertasExternoBackend/api/ofertas?numPagina=1&numRegistros=20&descripcionPuesto={encoded_kw}"
+
+    try:
+        resp = requests.get(url, headers={**HEADERS, "Accept": "application/json"}, timeout=15)
+        if resp.status_code != 200:
+            return jobs
+
+        data = resp.json()
+        ofertas = data.get("listaOfertas", []) or data.get("data", []) or []
+
+        for oferta in ofertas:
+            title = oferta.get("descripcionPuesto", "") or oferta.get("titulo", "")
+            company = oferta.get("descripcionEntidad", "") or oferta.get("entidad", "Estado")
+            location = oferta.get("departamento", "Lima")
+            href = oferta.get("urlDetalle", "")
+            if not href:
+                id_oferta = oferta.get("idOferta", "")
+                if id_oferta:
+                    href = f"https://app.servir.gob.pe/DifusionOfertasExterno/faces/consultas/oferta.xhtml?idOferta={id_oferta}"
+
+            if not title:
+                continue
+
+            days = 3
+            fecha = oferta.get("fechaPublicacion", "")
+            if fecha:
+                try:
+                    dt = datetime.strptime(fecha[:10], "%Y-%m-%d")
+                    days = (datetime.now() - dt).days
+                except (ValueError, TypeError):
+                    pass
+
+            jobs.append({
+                "title": title,
+                "company": company,
+                "location": location,
+                "platform": "Talento Perú",
+                "area": classify_area(title),
+                "days": max(0, days),
+                "salary": oferta.get("rangoSalarial", ""),
+                "url": href,
+                "id": job_id(title, company),
+                "reconocida": is_empresa_reconocida(company),
+            })
+
+    except Exception as e:
+        print(f"  [Talento Peru] Error buscando '{keyword}': {e}")
+
+    time.sleep(1)
+    return jobs
+
+
 # === MAIN ===
 
 
@@ -501,6 +689,8 @@ def main():
         ("Indeed", scrape_indeed),
         ("CompuTrabajo", scrape_computrabajo),
         ("Bumeran", scrape_bumeran),
+        ("Jooble", scrape_jooble),
+        ("Talento Perú", scrape_talento_peru),
     ]
 
     for platform_name, scraper_fn in scrapers:
@@ -512,6 +702,9 @@ def main():
             new = 0
             for job in results:
                 if job["id"] not in all_jobs and job["days"] <= MAX_DAYS_OLD:
+                    # Filtrar: solo puestos que realmente sean de practicante
+                    if not is_practicante(job["title"]):
+                        continue
                     all_jobs[job["id"]] = job
                     new += 1
             platform_count += new
