@@ -2,8 +2,9 @@ name: Actualizar puestos de prácticas
 
 on:
   schedule:
-    - cron: '0 12 * * 1-5'
-  workflow_dispatch:
+    # Cada 2 horas, todos los días
+    - cron: '0 */2 * * *'
+  workflow_dispatch: # Permite ejecutar manualmente
 
 permissions:
   contents: write
